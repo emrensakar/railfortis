@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="An illustrated guide to the Cyber Resilience Act for railway manufacturers, plus updates from EU institutions." name="description"/>
+<meta content="noindex" name="robots"/>
+<meta content="#123B3D" name="theme-color"/>
+<meta content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'" http-equiv="Content-Security-Policy"/>
+<title>RailFortis | CRA Guide</title>
+<link href="../favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="../favicon.ico" rel="icon" sizes="any"/>
+<link href="../apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="../assets/site.css" rel="stylesheet"/>
+<link href="../assets/guide.css" rel="stylesheet"/>
+<link href="../cra-briefing/" hreflang="en" rel="alternate"/><link href="../tr/cra-briefing/" hreflang="tr" rel="alternate"/><link href="../cs/cra-briefing/" hreflang="cs" rel="alternate"/><link href="../de/cra-briefing/" hreflang="de" rel="alternate"/><script class="locale-script" defer="" src="../assets/language.js"></script></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap header-inner">
+<a aria-label="RailFortis home" class="brand" href="../">
+<picture>
+<source media="(max-width: 50rem)" srcset="../assets/RailFortis-compact-reversed.svg"/>
+<img alt="RailFortis — Railway Cybersecurity &amp; Compliance" src="../assets/RailFortis-primary-reversed.svg" width="320"/>
+</picture>
+</a>
+<nav aria-label="Main navigation">
+<a href="../">Home</a>
+<a href="../services/">Services</a>
+<a aria-current="page" href="../cra-briefing/">CRA Guide</a>
+<a href="../contact/">Contact</a>
+</nav>
+<details class="language-menu"><summary>English</summary><div class="language-options"><a aria-current="true" href="../cra-briefing/" hreflang="en" lang="en">English</a><a href="../tr/cra-briefing/" hreflang="tr" lang="tr">Türkçe</a><a href="../cs/cra-briefing/" hreflang="cs" lang="cs">Čeština</a><a href="../de/cra-briefing/" hreflang="de" lang="de">Deutsch</a></div></details></div>
+</header>
+<main id="main" tabindex="-1">
+<section class="guide-cover dark" id="product-guide"><div class="wrap guide-split"><div><p class="label">Railway product guide</p><h1>The Cyber Resilience Act in rail</h1><p class="intro">An onboard Ethernet switch can spend years in service after its first EU sale. What must its manufacturer demonstrate before release, and what happens when a supplier reports a vulnerability five years later?</p><a class="text-link" href="#scope">Follow the switch through the CRA ↓</a></div><figure class="rail-figure">
+<div class="drawing">
+<img alt="Side elevation of a passenger train. A copper line connects the highlighted onboard Ethernet switch to an enlarged view of its enclosure and connectors. A dashed box identifies the firmware." height="514" src="../assets/railway-switch.svg" width="720"/>
+<span aria-hidden="true" class="drawing-title">Onboard Ethernet switch</span>
+<span aria-hidden="true" class="drawing-firmware">Firmware</span>
+<span aria-hidden="true" class="drawing-boundary">Supplier boundary</span>
+</div>
+<figcaption>Illustrative train network. The switch and its firmware form the example supplier’s product boundary.</figcaption>
+</figure></div></section>
+<nav aria-label="Guide contents" class="guide-index"><div class="wrap"><a href="#scope">Product scope &amp; responsibilities</a><a href="#evidence">Conformity assessment</a><a href="#support">In-service support</a><a href="#reporting">Reporting obligations</a><a href="#timeline">CRA application dates</a><a href="#updates">Regulatory updates</a></div></nav>
+<section class="guide-chapter paper" id="scope"><div class="wrap guide-split"><div><h2>Product scope &amp; responsibilities</h2><p class="guide-context">EU market access</p></div><div><p class="intro">Start with what the customer buys. In this example, a supplier sells a managed onboard switch under its own name. Its firmware and management interface are part of the product being assessed.</p><p>The CRA covers hardware and software made available on the EU market whose intended or reasonably foreseeable use includes a direct or indirect data connection to a device or network. A closed train network can qualify. Check exclusions and the role of each economic operator for the actual supply arrangement.</p><div class="guide-pair"><div><h3>CRA · the product</h3><p>The manufacturer is responsible for the switch’s security and conformity. A business supplying a product under its own name or substantially modifying it can take on manufacturer obligations.</p></div><div><h3>NIS2 · the organisation</h3><p>A railway undertaking or infrastructure manager may have duties for operational resilience and supplier risk under national law. A tender may therefore ask about incident contacts or continuity. A contract alone does not determine the supplier’s own NIS2 status.</p></div></div><p class="guide-ref"><a href="https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng">CRA Articles 2, 3 and 21</a> · <a href="https://digital-strategy.ec.europa.eu/en/policies/nis2-directive">NIS2 scope and national implementation</a></p></div></div></section>
+<section class="guide-chapter paper" id="evidence"><div class="wrap"><div class="guide-split"><div><h2>Conformity assessment</h2><p class="guide-context">Technical documentation and CE marking</p></div><p class="intro">Suppose an unauthorised configuration change could interrupt onboard communications. The technical file should explain why that matters, how the switch limits it and what evidence supports the claim for the firmware being shipped.</p></div>
+<figure class="process"><figcaption>One risk traced through a managed switch release</figcaption><ol><li><b>Operating context</b><span>Maintenance staff configure the switch in the depot.</span></li><li><b>Security decision</b><span>Only authorised roles may change the network configuration.</span></li><li><b>Verification</b><span>A dated check records whether a read-only user can alter settings.</span></li><li><b>Release evidence</b><span>The technical file links the result to the firmware version and remaining limitations.</span></li></ol></figure>
+<figure class="phase-map"><figcaption>Where the work falls in a railway product programme</figcaption><table><thead><tr><th scope="col">Workstream</th><th scope="col">Design</th><th scope="col">Release</th><th scope="col">In service</th></tr></thead><tbody>
+<tr><th scope="row">Risk assessment</th><td>Model</td><td>Verify</td><td>Revisit</td></tr>
+<tr><th scope="row">Technical file</th><td>Build</td><td>Baseline</td><td>Update</td></tr>
+<tr><th scope="row">Security support</th><td>Plan</td><td>Publish terms</td><td>Maintain</td></tr>
+</tbody></table><p>Illustrative workstreams for one switch family. A new firmware version can send a change back through risk review and verification.</p></figure>
+<div class="guide-split"><h3>Decisions behind the CE marking</h3><div class="accordion">
+<details open=""><summary>What does Annex I require?</summary><div class="detail-body"><p>Part I addresses product security. For the switch, relevant choices might include secure defaults, access control, availability and secure updates. Part II addresses how the manufacturer handles vulnerabilities. Record how the risk assessment informs the applicable requirements, including the reasons for any requirement judged inapplicable.</p></div></details>
+<details><summary>When does the assessment route change?</summary><div class="detail-body"><p>Annex III lists switches in Class I. The implementing regulation describes switches that forward packets and have a management plane. Compare the marketed product’s core functionality with that description. An Ethernet port alone cannot settle the classification.</p><p>For a Class I product, using internal control depends on full coverage through the means specified in Article 32. Where those conditions are unmet, the relevant requirements need an external assessment route. A rail safety approval answers a separate question.</p><a href="https://eur-lex.europa.eu/eli/reg_impl/2025/2392/oj/eng">EU technical descriptions of product categories</a></div></details>
+<details><summary>What goes into the release decision?</summary><div class="detail-body"><p>The technical documentation identifies the product, design, risk assessment, applicable requirements and verification results. Once the applicable conformity procedure is complete and conformity demonstrated, the manufacturer draws up the EU declaration of conformity and affixes the CE marking. Authorities can require corrections and, where warranted, restrict supply, withdraw products or order a recall.</p></div></details>
+</div></div><p class="guide-ref"><a href="https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng">CRA Articles 13, 28–32 and 54 · Annexes I, III and VII</a></p></div></section>
+<section class="guide-chapter guide-tint" id="support"><div class="wrap guide-split"><div><h2>In-service support</h2><p class="guide-context">Vulnerability handling and security updates</p></div><div><p class="intro">A supplier advisory names a software component. The fleet operator knows the installed switch model. Connecting those two facts requires a record of what shipped in each firmware release.</p><dl class="guide-ledger"><div><dt>Component evidence</dt><dd>A machine-readable software bill of materials (SBOM) covering at least top-level dependencies helps identify potentially affected releases. A match starts an impact assessment.</dd></div><div><dt>Security support</dt><dd>The manufacturer sets a support period reflecting expected use. The general minimum is five years. If expected use is shorter, the period corresponds to that lifetime. Long-lived railway equipment needs a rationale grounded in its service conditions.</dd></div><div><dt>Fleet deployment</dt><dd>The manufacturer handles vulnerabilities and provides security updates through the support period. The operator may schedule installation around maintenance windows. Clear version information and deployment instructions connect these responsibilities.</dd></div></dl><p class="guide-ref"><a href="https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng">CRA Article 13 and Annex I, Part II</a></p></div></div></section>
+<section class="guide-chapter dark" id="reporting"><div class="wrap"><div class="guide-split"><div><h2>Reporting obligations</h2><p class="guide-context">CRA Article 14</p></div><p class="intro">For a manufacturer, the clock begins on awareness of an actively exploited vulnerability in the product or a severe incident affecting its security. A supplier notice alone does not establish either trigger.</p></div><ol class="clockline"><li><strong>24 hours</strong><b>Early warning</b><span>Notify without undue delay and within 24 hours of awareness through the Single Reporting Platform.</span></li><li><strong>72 hours</strong><b>Vulnerability or incident notification</b><span>Measured from awareness, including the information required for the event unless already provided.</span></li><li><strong>Final report</strong><b>Two different deadlines</b><span><em>Actively exploited vulnerability</em>Within 14 days after a corrective or mitigating measure becomes available.</span><span><em>Severe incident</em>Within one month after the incident notification.</span></li></ol><p>Manufacturers also inform impacted users, and where appropriate all users, about the event and measures they can take.</p><a class="text-link" href="https://digital-strategy.ec.europa.eu/en/policies/cra-reporting">Commission guidance on CRA reporting</a></div></section>
+<section class="guide-chapter paper" id="timeline"><div class="wrap guide-split"><div><h2>CRA application dates</h2><p class="guide-context">Transition for existing products</p></div><div><ol class="guide-dates"><li><time datetime="2026-06-11">11 June 2026</time><p>Chapter IV began applying to the notification of conformity assessment bodies, subject to the Article 35(1) exception.</p></li><li><time datetime="2026-09-11">11 September 2026</time><p>Article 14 manufacturer reporting began, including for in-scope products already on the EU market.</p></li><li><time datetime="2027-12-11">11 December 2027</time><p>The main product and conformity obligations apply. For a fleet order spanning this date, establish when each unit is first placed on the EU market.</p></li></ol><details class="guide-transition"><summary>What about an existing switch model?</summary><p>For a unit placed on the market before 11 December 2027, the main requirements generally apply only if it undergoes a substantial modification from that date. A later unit of the same model can have a different placement date. Assess the effect of any change on intended purpose or conformity.</p></details><p class="guide-ref"><a href="https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng">CRA Articles 69 and 71</a></p></div></div></section>
+<section class="section paper" id="updates">
+<div class="wrap editorial">
+<div><h2>Regulatory updates</h2></div>
+<div class="news">
+<article>
+<p class="label"><time datetime="2026-11-19">19 November 2026</time> · European Commission</p>
+<h3>First European standard supporting the CRA</h3>
+<p>The Commission announced the publication of a standard covering general cybersecurity principles across the product lifecycle. Railway suppliers can use those principles to organise design and support evidence. Check the Official Journal before relying on a standard for any presumption of conformity.</p>
+<a class="text-link" href="https://digital-strategy.ec.europa.eu/en/news/first-european-standard-published-support-cyber-resilience-act">Read the Commission update</a>
+</article>
+<article>
+<p class="label"><time datetime="2026-09-11">11 September 2026</time> · ENISA</p>
+<h3>Single Reporting Platform launches</h3>
+<p>ENISA launched the platform for mandatory CRA reports. Railway manufacturers can use this milestone to confirm who will assess a reportable event, prepare the notification and submit it within the applicable deadline.</p>
+<a class="text-link" href="https://www.enisa.europa.eu/news/the-cra-single-reporting-platform-is-launched">Read the ENISA announcement</a>
+</article>
+</div>
+</div>
+</section>
+<section class="section dark compact-section">
+<div class="wrap editorial"><h2>Apply the CRA to your product.</h2><div class="actions"><a class="button button-primary" href="../contact/?service=assessment">Discuss your product</a><a class="text-link" href="../services/#self-check">Try the readiness self-check</a></div></div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="wrap footer-inner">
+<a aria-label="RailFortis home" class="footer-brand" href="../"><img alt="RailFortis — Railway Cybersecurity &amp; Compliance" src="../assets/RailFortis-primary-reversed.svg" width="270"/></a>
+<nav aria-label="Footer navigation" class="footer-nav">
+<h2>Explore</h2>
+<div class="footer-links">
+<a href="../">Home</a>
+<a href="../services/">Services</a>
+<a aria-current="page" href="../cra-briefing/">CRA Guide</a>
+<a href="../contact/">Contact</a>
+</div>
+</nav>
+<div class="footer-contact">
+<h2>Get in touch</h2>
+<address><a href="mailto:contact@railfortis.eu">contact@railfortis.eu</a><span>Prague, Czech Republic</span></address>
+</div>
+</div>
+</footer>
+</body>
+</html>

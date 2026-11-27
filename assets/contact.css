@@ -1,0 +1,26 @@
+.contact-page { padding-block: clamp(1.5rem, 4vh, 3rem); }
+.contact-page .contact-grid { grid-template-columns: minmax(0,.7fr) minmax(0,1.3fr); gap: clamp(2rem,4vw,4rem); }
+.contact-lead { background: var(--petrol); color: var(--chalk); padding: clamp(1.25rem,2vw,2rem); border-top: 3px solid var(--copper); }
+.contact-page .contact-lead h1 { color: var(--chalk); font-size: clamp(2.25rem,3.2vw,3.4rem); line-height: 1.04; }
+.contact-lead .intro { color: var(--chalk); margin-block: 1.2rem; max-width: 34ch; }
+.direct-contact { border-top: 1px solid var(--line-dark); padding-top: 1.4rem; margin-top: clamp(1.5rem,4vw,4rem); }
+.contact-page .direct-contact h2 { font: 600 1.05rem var(--heading); color: var(--chalk); margin-bottom: .35rem; }
+.direct-contact a { font: 600 clamp(1.45rem,2.3vw,2.2rem) var(--heading); text-underline-offset: .18em; overflow-wrap: anywhere; }
+.direct-contact p { margin: .7rem 0 0; }
+.contact-lead :focus-visible { outline-color: var(--chalk); }
+.contact-page .enquiry h2 { font-size: clamp(2rem,3vw,3rem); }
+.contact-page .form-notice { font-size: .98rem; margin: .85rem 0 1.15rem; padding-block: .65rem; }
+.contact-page textarea { resize: vertical; }
+.contact-page .enquiry { max-width: none; min-width: 0; }
+.contact-page .select-wrap { margin-bottom: 1rem; }
+.contact-page .field-grid { margin: 1rem 0 1.25rem; gap: .95rem 1.4rem; }
+@media (min-width: 68rem) and (max-height: 52rem) {
+  .contact-page { padding-block: 1.2rem; }
+  .contact-page .field-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+}
+.contact-page .draft .field-note { margin-top: .7rem; }
+@media (max-width: 50rem) {
+  .contact-page .contact-grid { grid-template-columns: minmax(0,1fr); }
+  .contact-lead .intro { max-width: 52ch; }
+  .direct-contact { margin-top: 1rem; padding-top: .85rem; }
+}

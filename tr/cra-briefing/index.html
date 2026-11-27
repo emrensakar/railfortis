@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+
+<html lang="tr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Demiryolu üreticileri için Cyber Resilience Yasası'na bir örnek, AB kurumlarından artı güncellemeler." name="description"/>
+<meta content="noindex" name="robots"/>
+<meta content="#123B3D" name="theme-color"/>
+<meta content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'" http-equiv="Content-Security-Policy"/>
+<title>RailFortis | CRA rehberi</title>
+<link href="../../favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="../../favicon.ico" rel="icon" sizes="any"/>
+<link href="../../apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="../../assets/site.css" rel="stylesheet"/>
+<link href="../../assets/guide.css" rel="stylesheet"/>
+<link href="../../cra-briefing/" hreflang="en" rel="alternate"/><link href="../../tr/cra-briefing/" hreflang="tr" rel="alternate"/><link href="../../cs/cra-briefing/" hreflang="cs" rel="alternate"/><link href="../../de/cra-briefing/" hreflang="de" rel="alternate"/><script class="locale-script" defer="" src="../../assets/language.js"></script></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap header-inner">
+<a aria-label="RailFortis ev" class="brand" href="../../tr/">
+<picture>
+<source media="(max-width: 50rem)" srcset="../../assets/RailFortis-compact-reversed.svg"/>
+<img alt="RailFortis – Demiryolu Siber Güvenlik ve Uyum" src="../../assets/RailFortis-primary-reversed.svg" width="320"/>
+</picture>
+</a>
+<nav aria-label="Ana navigasyon">
+<a href="../../tr/">Ana sayfa</a>
+<a href="../../tr/services/">Hizmetler</a>
+<a aria-current="page" href="../../tr/cra-briefing/">CRA rehberi</a>
+<a href="../../tr/contact/">İletişim</a>
+</nav>
+<details class="language-menu"><summary>Türkçe</summary><div class="language-options"><a href="../../cra-briefing/" hreflang="en" lang="en">English</a><a aria-current="true" href="../../tr/cra-briefing/" hreflang="tr" lang="tr">Türkçe</a><a href="../../cs/cra-briefing/" hreflang="cs" lang="cs">Čeština</a><a href="../../de/cra-briefing/" hreflang="de" lang="de">Deutsch</a></div></details></div>
+</header>
+<main id="main" tabindex="-1">
+<section class="guide-cover dark" id="product-guide"><div class="wrap guide-split"><div><p class="label">Demiryolu ürünü rehberi</p><h1>Demiryolu sektöründe Siber Dayanıklılık Yasası</h1><p class="intro">Tren içi bir Ethernet anahtarı AB’de ilk satışından sonra yıllarca hizmette kalabilir. Üretici pazara sunmadan önce neyi kanıtlamalıdır? Beş yıl sonra tedarikçisi bir güvenlik açığı bildirirse ne olur?</p><a class="text-link" href="#scope">CRA’yı bir ağ anahtarı örneği üzerinden inceleyin ↓</a></div><figure class="rail-figure">
+<div class="drawing">
+<img alt="Bir yolcu treninin Side Yükselişi. Bir bakır hattı, Ethernet'in üzerinde vurgulanan bir görünüme ve konektörlerine bağlanır. A dashed box, bilgisayarı tanımlar." height="514" src="../../assets/railway-switch.svg" width="720"/>
+<span aria-hidden="true" class="drawing-title">Tren içi Ethernet anahtarı</span>
+<span aria-hidden="true" class="drawing-firmware">Aygıt yazılımı</span>
+<span aria-hidden="true" class="drawing-boundary">Tedarikçi sınırı</span>
+</div>
+<figcaption>Örnek tren ağı. Anahtar ile aygıt yazılımı, örnekte tedarikçinin sunduğu ürünün sınırını oluşturur.</figcaption>
+</figure></div></section>
+<nav aria-label="Kılavuz içeriği" class="guide-index"><div class="wrap"><a href="#scope">Ürün kapsamı ve sorumluluklar</a><a href="#evidence">Uygunluk değerlendirmesi</a><a href="#support">Hizmet süresince destek</a><a href="#reporting">Bildirim yükümlülükleri</a><a href="#timeline">CRA uygulama tarihleri</a><a href="#updates">Mevzuat gelişmeleri</a></div></nav>
+<section class="guide-chapter paper" id="scope"><div class="wrap guide-split"><div><h2>Ürün kapsamı ve sorumluluklar</h2><p class="guide-context">AB piyasası erişim erişimi</p></div><div><p class="intro">Müşterinin satın aldığı üründen başlayın. Bu örnekte tedarikçi kendi adıyla yönetilebilir bir tren içi ağ anahtarı satıyor. Aygıt yazılımı ve yönetim arayüzü değerlendirilen ürünün parçalarıdır.</p><p>CRA, amaçlanan veya makul ölçüde öngörülebilir kullanımı bir cihaza ya da ağa doğrudan veya dolaylı veri bağlantısı içeren ve AB pazarında kullanıma sunulan donanım ve yazılımları kapsar. Kapalı bir tren ağı da kapsama girebilir. İstisnaları ve her ekonomik işletmecinin rolünü somut tedarik ilişkisine göre inceleyin.</p><div class="guide-pair"><div><h3>CRA · ürün</h3><p>Anahtarın güvenliğinden ve uygunluğundan üretici sorumludur. Ürünü kendi adıyla sunan veya üründe esaslı bir değişiklik yapan bir kuruluş da üretici yükümlülüklerini üstlenebilir.</p></div><div><h3>NIS2 · Organizasyon</h3><p>Bir demiryolu işletmesinin veya altyapı yöneticisinin, ulusal mevzuat uyarınca operasyonel dayanıklılık ve tedarikçi risklerine ilişkin yükümlülükleri olabilir. Bu nedenle ihalede olay irtibat kişileri veya iş sürekliliği sorulabilir. Sözleşme tek başına tedarikçinin NIS2 kapsamındaki statüsünü belirlemez.</p></div></div><p class="guide-ref"><a href="https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng">CRA’nın 2, 3 ve 21. maddeleri</a> · <a href="https://digital-strategy.ec.europa.eu/en/policies/nis2-directive">NIS2 kapsamı ve ulusal uygulama</a></p></div></div></section>
+<section class="guide-chapter paper" id="evidence"><div class="wrap"><div class="guide-split"><div><h2>Uygunluk değerlendirmesi</h2><p class="guide-context">Teknik dokümanlar ve CE işareti</p></div><p class="intro">Yetkisiz bir yapılandırma değişikliğinin tren içi haberleşmeyi kesintiye uğratabileceğini düşünün. Teknik dosya, bu riskin önemini, anahtarın riski nasıl sınırladığını ve teslim edilen yazılım sürümü için hangi kanıtların mevcut olduğunu açıklamalıdır.</p></div>
+<figure class="process"><figcaption>Yönetilebilir bir ağ anahtarında riskten sürüm kanıtına</figcaption><ol><li><b>İşletim bağlamı</b><span>Bakım personeli ağ anahtarını depoda yapılandırır.</span></li><li><b>Güvenlik kararı</b><span>Ağ yapılandırmasını yalnızca yetkili roller değiştirebilir.</span></li><li><b>Doğrulama</b><span>Tarihli bir test kaydı, salt okunur erişime sahip bir kullanıcının ayarları değiştirip değiştiremediğini gösterir.</span></li><li><b>Yayınlama delilleri</b><span>Teknik dosya, bilgisayar versiyonuna ve kalan kısıtlamalara sonucu ilişkilendirir.</span></li></ol></figure>
+<figure class="phase-map"><figcaption>Demiryolu ürününün yaşam döngüsünde yapılacak çalışmalar</figcaption><table><thead><tr><th scope="col">Çalışma alanı</th><th scope="col">Tasarım Tasarımı</th><th scope="col">Salı günü</th><th scope="col">Hizmetinde In service</th></tr></thead><tbody>
+<tr><th scope="row">Risk değerlendirmesi</th><td>Modelle</td><td>Doğrula</td><td>Revisit</td></tr>
+<tr><th scope="row">Teknik dosya</th><td>Oluştur</td><td>Referans sürümü kaydet</td><td>Güncelle</td></tr>
+<tr><th scope="row">Güvenlik Desteği</th><td>Planla</td><td>Publish terms</td><td>Korumayı korumak</td></tr>
+</tbody></table><p>Tek bir ağ anahtarı ailesi için örnek çalışma alanları. Yeni bir aygıt yazılımı sürümü, risk değerlendirmesi ve doğrulamanın yeniden ele alınmasını gerektirebilir.</p></figure>
+<div class="guide-split"><h3>CE işaretinden önce alınan kararlar</h3><div class="accordion">
+<details open=""><summary>Ek I hangi gereklilikleri getirir?</summary><div class="detail-body"><p>Ek I’in ilk bölümü ürün güvenliğine ilişkindir. Ağ anahtarında güvenli varsayılan ayarlar, erişim denetimi, kullanılabilirlik ve güvenli güncelleme önem taşıyabilir. İkinci bölüm üreticinin güvenlik açıklarını nasıl yönettiğini ele alır. Risk değerlendirmesine göre hangi gerekliliklerin uygulanacağını ve uygulanmayanların gerekçesini kaydedin.</p></div></details>
+<details><summary>Uygunluk değerlendirme yolu hangi durumlarda değişir?</summary><div class="detail-body"><p>Ek III, ağ anahtarlarını Sınıf I’de listeler. Uygulama tüzüğü, paket ileten ve bir yönetim düzlemine sahip anahtarları tanımlar. Piyasaya sunulan ürünün temel işlevini bu tanımla karşılaştırın. Bir Ethernet bağlantı noktasının varlığı tek başına sınıflandırmayı belirlemez.</p><p>Sınıf I ürünlerde iç kontrol yolunu kullanabilmek için 32. maddede belirtilen araçların ilgili gereklilikleri tam olarak kapsaması gerekir. Koşullar karşılanmıyorsa bu gereklilikler için dış değerlendirme gerekir. Demiryolu emniyet onayı ayrı bir konudur.</p><a href="https://eur-lex.europa.eu/eli/reg_impl/2025/2392/oj/eng">EU Ürün kategorilerinin teknik açıklaması</a></div></details>
+<details><summary>Ürünün piyasaya sunulması için hangi belgeler gerekir?</summary><div class="detail-body"><p>Teknik belgeler; ürünü, tasarımını, risk değerlendirmesini, geçerli gereklilikleri ve doğrulama sonuçlarını tanımlar. İlgili prosedür tamamlanıp uygunluk gösterildiğinde üretici AB uygunluk beyanını düzenler ve CE işaretini iliştirir. Yetkili makamlar düzeltme isteyebilir, gerektiğinde tedariki kısıtlayabilir veya piyasadan çekme ya da geri çağırma kararı verebilir.</p></div></details>
+</div></div><p class="guide-ref"><a href="https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng">CRA’nın 13, 28–32 ve 54. maddeleri ile Ek I, III ve VII</a></p></div></section>
+<section class="guide-chapter guide-tint" id="support"><div class="wrap guide-split"><div><h2>Hizmet süresince destek</h2><p class="guide-context">Güvenlik açıklarının yönetimi ve güvenlik güncellemeleri</p></div><div><p class="intro">Tedarikçi duyurusunda bir yazılım bileşeni belirtilir. Filo işletmecisi kurulu anahtar modelini bilir. Bu iki bilgiyi ilişkilendirmek için her aygıt yazılımı sürümünün bileşen kaydı gerekir.</p><dl class="guide-ledger"><div><dt>Bitirme kanıtları</dt><dd>En azından üst düzey bağımlılıkları kapsayan, makine tarafından okunabilir bir yazılım bileşen listesi (SBOM), etkilenebilecek sürümleri belirlemeye yardımcı olur. Bir eşleşme bulunduğunda etkisi ayrıca değerlendirilir.</dd></div><div><dt>Güvenlik Desteği</dt><dd>Üretici, öngörülen kullanım süresini dikkate alarak destek süresini belirler. Genel alt sınır beş yıldır. Kullanım ömrü daha kısaysa destek süresi bu ömre karşılık gelir. Uzun ömürlü demiryolu ekipmanlarında süre, gerçek hizmet koşullarına göre gerekçelendirilmelidir.</dd></div><div><dt>Filo dağıtım</dt><dd>Üretici güvenlik açıklarını yönetir ve destek süresi boyunca güvenlik güncellemeleri sağlar. İşletmeci, kurulumu bakım aralıklarına göre planlayabilir. Sürüm bilgileri ve kurulum talimatları bu sorumlulukları birbirine bağlar.</dd></div></dl><p class="guide-ref"><a href="https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng">CRA Madde 13 ve Ek I, Bölüm II</a></p></div></div></section>
+<section class="guide-chapter dark" id="reporting"><div class="wrap"><div class="guide-split"><div><h2>Bildirim yükümlülükleri</h2><p class="guide-context">CRA Madde 14</p></div><p class="intro">Üretici, ürünündeki aktif olarak istismar edilen bir güvenlik açığından veya ürün güvenliğini etkileyen ciddi bir olaydan haberdar olduğunda süre işlemeye başlar. Tedarikçi duyurusu tek başına bu koşullardan birinin gerçekleştiğini göstermez.</p></div><ol class="clockline"><li><strong>24 saat</strong><b>Erken uyarı</b><span>Olaydan haberdar olduktan sonra gereksiz gecikme olmaksızın ve en geç 24 saat içinde Tek Bildirim Platformu üzerinden erken uyarı yapın.</span></li><li><strong>72 saat</strong><b>Güvenlik açığı veya olay bildirimi</b><span>Süre, olaydan haberdar olunduğu anda başlar. Daha önce sunulmamışsa olay türü için gereken bilgiler bildirime eklenir.</span></li><li><strong>Son Rapor</strong><b>İki farklı tarih</b><span><em>Aktif olarak istismar edilen güvenlik açığı</em>Düzeltici veya etkileri azaltıcı bir önlemin kullanıma sunulmasından itibaren 14 gün içinde.</span><span><em>Ciddi olay</em>Olay bildiriminin sunulmasından itibaren bir ay içinde.</span></li></ol><p>Üretici, etkilenen kullanıcıları ve uygun olduğunda tüm kullanıcıları olay ve alabilecekleri önlemler hakkında da bilgilendirir.</p><a class="text-link" href="https://digital-strategy.ec.europa.eu/en/policies/cra-reporting">CRA raporlama Komisyonu rehberliği</a></div></section>
+<section class="guide-chapter paper" id="timeline"><div class="wrap guide-split"><div><h2>CRA uygulama tarihleri</h2><p class="guide-context">Mevcut ürünler için geçiş</p></div><div><ol class="guide-dates"><li><time datetime="2026-06-11">11 Haziran 2026</time><p>IV. Bölüm, 35. maddenin 1. fıkrasındaki istisna saklı kalmak üzere, uygunluk değerlendirme kuruluşlarının bildiriminde uygulanmaya başladı.</p></li><li><time datetime="2026-09-11">11 Eylül 2026</time><p>14. madde uyarınca üreticilerin bildirim yükümlülüğü başladı. Bu yükümlülük, AB pazarına daha önce sunulmuş ve düzenleme kapsamına giren ürünleri de kapsar.</p></li><li><time datetime="2027-12-11">11 Aralık 2027</time><p>Ürün güvenliği ve uygunluğa ilişkin ana yükümlülükler uygulanır. Teslimatları bu tarihin öncesine ve sonrasına yayılan bir filo siparişinde her birimin AB pazarına ilk sunulduğu tarih belirlenmelidir.</p></li></ol><details class="guide-transition"><summary>Mevcut bir ağ anahtarı modeli için ne değişir?</summary><p>11 Aralık 2027’den önce piyasaya sunulmuş bir birim için ana gereklilikler, kural olarak ancak bu tarihten itibaren esaslı bir değişiklik yapılırsa geçerli olur. Aynı modelin daha sonra satılan birimi farklı bir tarihte piyasaya sunulmuş olabilir. Değişikliğin kullanım amacı ve uygunluk üzerindeki etkisi incelenir.</p></details><p class="guide-ref"><a href="https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng">CRA’nın 69 ve 71. maddeleri</a></p></div></div></section>
+<section class="section paper" id="updates">
+<div class="wrap editorial">
+<div><h2>Mevzuat gelişmeleri</h2></div>
+<div class="news">
+<article>
+<p class="label"><time datetime="2026-11-19">19 Kasım 2026</time> · Avrupa Komisyonu</p>
+<h3>CRA’yı destekleyen ilk Avrupa standardı</h3>
+<p>Komisyon, ürünün tüm yaşam döngüsünü kapsayan genel siber güvenlik ilkelerine ilişkin standardın yayımlandığını duyurdu. Demiryolu tedarikçileri bu ilkelerden tasarım ve destek kanıtlarını düzenlerken yararlanabilir. Uygunluk varsayımına dayanmadan önce Avrupa Birliği Resmî Gazetesi’ndeki atıflar kontrol edilmelidir.</p>
+<a class="text-link" href="https://digital-strategy.ec.europa.eu/en/news/first-european-standard-published-support-cyber-resilience-act">Komisyon güncellemesini okuyun</a>
+</article>
+<article>
+<p class="label"><time datetime="2026-09-11">11 Eylül 2026</time> · ENISA</p>
+<h3>Tek Raporlama Platformu</h3>
+<p>ENISA, zorunlu CRA bildirimleri için platformu açtı. Demiryolu üreticileri, olayı kimin değerlendireceğini ve bildirimi süresi içinde kimin hazırlayıp sunacağını netleştirebilir.</p>
+<a class="text-link" href="https://www.enisa.europa.eu/news/the-cra-single-reporting-platform-is-launched">ENISA duyuruyu okuyun</a>
+</article>
+</div>
+</div>
+</section>
+<section class="section dark compact-section">
+<div class="wrap editorial"><h2>CRA'yı ürüninize uygulayın.</h2><div class="actions"><a class="button button-primary" href="../../tr/contact/?service=assessment">Ürününüzü görüşelim</a><a class="text-link" href="../../tr/services/#self-check">Hazırlık kendini kontrol etmeye çalışın</a></div></div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="wrap footer-inner">
+<a aria-label="RailFortis ev" class="footer-brand" href="../../tr/"><img alt="RailFortis – Demiryolu Siber Güvenlik ve Uyum" src="../../assets/RailFortis-primary-reversed.svg" width="270"/></a>
+<nav aria-label="Footer navigasyon" class="footer-nav">
+<h2>Site haritası</h2>
+<div class="footer-links">
+<a href="../../tr/">Ana sayfa</a>
+<a href="../../tr/services/">Hizmetler</a>
+<a aria-current="page" href="../../tr/cra-briefing/">CRA rehberi</a>
+<a href="../../tr/contact/">İletişim</a>
+</div>
+</nav>
+<div class="footer-contact">
+<h2>İletişim</h2>
+<address><a href="mailto:contact@railfortis.eu">contact@railfortis.eu</a><span>Prag, Çek Cumhuriyeti</span></address>
+</div>
+</div>
+</footer>
+</body>
+</html>

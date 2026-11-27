@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2061 763" preserveAspectRatio="xMaxYMin slice" fill="none">
+  <defs>
+    <!-- Five radio paths, followed by the backhaul from the mast to the cloud. -->
+    <path id="routes" d="M1155 427V376L1214 317H1312 M1502 442V408L1560 350H1661L1726 285 M1620 382V358L1683 295H1716 M1463 313V286L1518 231H1630 M1330 207V180L1360 150H1536L1588 202 M1312 317L1427 202H1659L1716 145H1818L1889 185 M1630 231L1659 202 M1726 285L1826 185H1889 M1889 185V123L1831 65H1720"/>
+    <g id="terminal"><circle r="7" fill="#273d40" stroke="#e0d3b3" stroke-width="1.8"/><circle r="2.7" fill="#e9c897"/></g>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <use href="#routes" stroke="#203438" stroke-opacity=".74" stroke-width="4.5"/>
+    <use href="#routes" stroke="#f0d8ae" stroke-opacity=".92" stroke-width="2.25" stroke-dasharray="9 4"/>
+    <g fill="#b99165" stroke="#ede6d5" stroke-width="1.5">
+      <circle cx="1659" cy="202" r="4"/><circle cx="1889" cy="185" r="6"/>
+    </g>
+    <use href="#terminal" x="1155" y="427"/><use href="#terminal" x="1502" y="442"/>
+    <use href="#terminal" x="1620" y="382"/><use href="#terminal" x="1463" y="313"/>
+    <use href="#terminal" x="1330" y="207"/>
+    <!-- A small axonometric cloud-compute node, drawn in the same visual language as the paths. -->
+    <g transform="translate(1664 48)">
+      <path d="m-44 14 45 17 49-19v7L1 39l-45-18zm0 13 45 17 49-19v5L1 50l-45-18z" fill="#2e4548" fill-opacity=".78" stroke="#dbc39b" stroke-width="1.6"/>
+      <path d="m-44 14 48-17 46 15-49 19z" fill="#577071" fill-opacity=".78" stroke="#ece0c6" stroke-width="1.8"/>
+      <path d="M-21 10c-8-1-10-12-3-16 1-9 11-13 18-9 5-15 27-14 30 2 15-2 21 20 5 23z" fill="#344c50" fill-opacity=".92" stroke="#e6ded0" stroke-width="2.8"/>
+      <path d="m-4 22 9 3 8-3m37-7 6 2" stroke="#e7bd85" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

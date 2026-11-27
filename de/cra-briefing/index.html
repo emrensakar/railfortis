@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+
+<html lang="de">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Ein illustrierter Leitfaden zum Cyber Resilience Act für Eisenbahnhersteller sowie Updates von EU-Institutionen." name="description"/>
+<meta content="noindex" name="robots"/>
+<meta content="#123B3D" name="theme-color"/>
+<meta content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'" http-equiv="Content-Security-Policy"/>
+<title>RailFortis | CRA-Leitfaden</title>
+<link href="../../favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="../../favicon.ico" rel="icon" sizes="any"/>
+<link href="../../apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="../../assets/site.css" rel="stylesheet"/>
+<link href="../../assets/guide.css" rel="stylesheet"/>
+<link href="../../cra-briefing/" hreflang="en" rel="alternate"/><link href="../../tr/cra-briefing/" hreflang="tr" rel="alternate"/><link href="../../cs/cra-briefing/" hreflang="cs" rel="alternate"/><link href="../../de/cra-briefing/" hreflang="de" rel="alternate"/><script class="locale-script" defer="" src="../../assets/language.js"></script></head>
+<body>
+<a class="skip" href="#main">Überspringen zum Inhalt</a>
+<header class="site-header">
+<div class="wrap header-inner">
+<a aria-label="RailFortis nach Hause" class="brand" href="../../de/">
+<picture>
+<source media="(max-width: 50rem)" srcset="../../assets/RailFortis-compact-reversed.svg"/>
+<img alt="RailFortis — Eisenbahn-Cybersicherheit und -Compliance" src="../../assets/RailFortis-primary-reversed.svg" width="320"/>
+</picture>
+</a>
+<nav aria-label="Hauptverkehrsschifffahrt">
+<a href="../../de/">Startseite</a>
+<a href="../../de/services/">Leistungen</a>
+<a aria-current="page" href="../../de/cra-briefing/">CRA-Leitfaden</a>
+<a href="../../de/contact/">Kontakt</a>
+</nav>
+<details class="language-menu"><summary>Deutsch</summary><div class="language-options"><a href="../../cra-briefing/" hreflang="en" lang="en">English</a><a href="../../tr/cra-briefing/" hreflang="tr" lang="tr">Türkçe</a><a href="../../cs/cra-briefing/" hreflang="cs" lang="cs">Čeština</a><a aria-current="true" href="../../de/cra-briefing/" hreflang="de" lang="de">Deutsch</a></div></details></div>
+</header>
+<main id="main" tabindex="-1">
+<section class="guide-cover dark" id="product-guide"><div class="wrap guide-split"><div><p class="label">Eisenbahnproduktführer</p><h1>Der Cyber Resilience Act in der Bahnbranche</h1><p class="intro">Ein Onboard-Ethernet-Switch kann nach seinem ersten EU-Verkauf Jahre im Einsatz sein. Was muss der Hersteller vor der Veröffentlichung nachweisen, und was passiert, wenn ein Lieferant fünf Jahre später eine Schwachstelle meldet?</p><a class="text-link" href="#scope">Folgen Sie dem Wechsel durch die CRA ↓</a></div><figure class="rail-figure">
+<div class="drawing">
+<img alt="Seitenansicht eines Personenzugs. Eine Kupferleitung verbindet den hervorgehobenen Onboard-Ethernet-Switch mit einer vergrößerten Ansicht seines Gehäuses und seiner Anschlüsse. Eine gestrichelte Box identifiziert die Firmware." height="514" src="../../assets/railway-switch.svg" width="720"/>
+<span aria-hidden="true" class="drawing-title">Ethernet-Switch im Fahrzeug</span>
+<span aria-hidden="true" class="drawing-firmware">Firmware</span>
+<span aria-hidden="true" class="drawing-boundary">Lieferantengrenze</span>
+</div>
+<figcaption>Illustratives Zugnetz. Der Switch und seine Firmware bilden die Produktgrenze des Beispielanbieters.</figcaption>
+</figure></div></section>
+<nav aria-label="Leitfadeninhalte" class="guide-index"><div class="wrap"><a href="#scope">Produktumfang und Verantwortlichkeiten</a><a href="#evidence">Konformitätsbewertung</a><a href="#support">Unterstützung während des Betriebs</a><a href="#reporting">Meldepflichten</a><a href="#timeline">Geltungsbeginn der CRA-Pflichten</a><a href="#updates">Regulatorische Entwicklungen</a></div></nav>
+<section class="guide-chapter paper" id="scope"><div class="wrap guide-split"><div><h2>Produktumfang und Verantwortlichkeiten</h2><p class="guide-context">EU-Marktzugang</p></div><div><p class="intro">Beginnen Sie mit dem, was der Kunde kauft. In diesem Beispiel verkauft ein Anbieter einen Managed Onboard Switch unter seinem eigenen Namen. Die Firmware und die Management-Schnittstelle sind Teil des Produkts, das bewertet wird.</p><p>Die CRA umfasst Hardware und Software, die auf dem EU-Markt bereitgestellt werden und deren bestimmungsgemäße oder nach vernünftigem Ermessen vorhersehbare Verwendung eine direkte oder indirekte Datenverbindung zu einem Gerät oder Netzwerk einschließt. Ein geschlossenes Zugnetz kann sich qualifizieren. Überprüfen Sie die Ausschlüsse und die Rolle jedes Wirtschaftsbeteiligten für die tatsächliche Versorgungsregelung.</p><div class="guide-pair"><div><h3>CRA · das Produkt</h3><p>Der Hersteller ist für die Sicherheit und Konformität des Schalters verantwortlich. Ein Unternehmen, das ein Produkt unter seinem eigenen Namen liefert oder es wesentlich ändert, kann Herstellerverpflichtungen übernehmen.</p></div><div><h3>NIS2 · Die Organisation</h3><p>Ein Eisenbahnunternehmen oder Infrastrukturbetreiber kann nach nationalem Recht Aufgaben in Bezug auf die betriebliche Widerstandsfähigkeit und das Lieferantenrisiko haben. In einem Angebot kann daher nach Kontakten zwischen Zwischenfällen oder Kontinuität gefragt werden. Ein Vertrag allein bestimmt nicht den eigenen NIS2-Status des Lieferanten.</p></div></div><p class="guide-ref"><a href="https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng">CRA Artikel 2, 3 und 21</a> · <a href="https://digital-strategy.ec.europa.eu/en/policies/nis2-directive">NIS2-Anwendungsbereich und nationale Umsetzung</a></p></div></div></section>
+<section class="guide-chapter paper" id="evidence"><div class="wrap"><div class="guide-split"><div><h2>Konformitätsbewertung</h2><p class="guide-context">Technische Dokumentation und CE-Kennzeichnung</p></div><p class="intro">Angenommen, eine nicht autorisierte Konfigurationsänderung könnte die Kommunikation an Bord unterbrechen. Die technische Datei sollte erklären, warum dies wichtig ist, wie der Switch sie einschränkt und welche Beweise den Anspruch auf die ausgelieferte Firmware unterstützen.</p></div>
+<figure class="process"><figcaption>Ein Risiko, das durch eine Managed Switch Release verfolgt wird</figcaption><ol><li><b>Betriebskontext</b><span>Wartungspersonal konfiguriert den Schalter im Depot.</span></li><li><b>Sicherheitsentscheidung</b><span>Nur autorisierte Rollen können die Netzwerkkonfiguration ändern.</span></li><li><b>Überprüfung</b><span>Eine datierte Überprüfung zeichnet auf, ob ein schreibgeschützter Benutzer Einstellungen ändern kann.</span></li><li><b>Freigabenachweise</b><span>Die technische Datei verknüpft das Ergebnis mit der Firmware-Version und den verbleibenden Einschränkungen.</span></li></ol></figure>
+<figure class="phase-map"><figcaption>Wenn die Arbeit in ein Eisenbahnproduktprogramm fällt</figcaption><table><thead><tr><th scope="col">Workstream</th><th scope="col">Design</th><th scope="col">Freigabe</th><th scope="col">im Betrieb</th></tr></thead><tbody>
+<tr><th scope="row">Risikobewertung</th><td>Modell</td><td>Überprüfung</td><td>Wiederbesichtigung</td></tr>
+<tr><th scope="row">Technisches Dossier</th><td>Bauwerk</td><td>Basislinie</td><td>Aktualisierung</td></tr>
+<tr><th scope="row">Sicherheitsunterstützung</th><td>Plan</td><td>Veröffentlichung von Bedingungen</td><td>Behalten</td></tr>
+</tbody></table><p>Illustrative Workstreams für eine Switch-Familie. Eine neue Firmware-Version kann eine Änderung durch Risikoüberprüfung und -verifizierung zurücksenden.</p></figure>
+<div class="guide-split"><h3>Entscheidungen hinter der CE-Kennzeichnung</h3><div class="accordion">
+<details open=""><summary>Was verlangt Anhang I?</summary><div class="detail-body"><p>Teil I befasst sich mit der Produktsicherheit. Für den Switch können die relevanten Optionen sichere Standardeinstellungen, Zugriffskontrolle, Verfügbarkeit und sichere Updates umfassen. Teil II befasst sich damit, wie der Hersteller mit Schwachstellen umgeht. Geben Sie an, wie die Risikobewertung die geltenden Anforderungen beeinflusst, einschließlich der Gründe für etwaige Anforderungen, die als nicht anwendbar erachtet werden.</p></div></details>
+<details><summary>Wann ändert sich der Bewertungsweg?</summary><div class="detail-body"><p>Anhang III führt Switches in Klasse I auf. Die Durchführungsverordnung beschreibt Geräte mit Paketweiterleitung und Managementebene. Maßgeblich ist die Kernfunktion des vermarkteten Produkts. Ein Ethernet-Anschluss allein entscheidet nicht über die Einstufung.</p><p>Bei Produkten der Klasse I setzt die interne Kontrolle voraus, dass die in Artikel 32 genannten Mittel die einschlägigen Anforderungen vollständig abdecken. Andernfalls ist für diese Anforderungen eine externe Bewertung erforderlich. Die eisenbahntechnische Sicherheitszulassung verfolgt einen anderen Zweck.</p><a href="https://eur-lex.europa.eu/eli/reg_impl/2025/2392/oj/eng">Technische Beschreibungen der EU-Produktkategorien</a></div></details>
+<details><summary>Was geht in die Freigabeentscheidung ein?</summary><div class="detail-body"><p>In der technischen Dokumentation werden das Produkt, das Design, die Risikobewertung, die geltenden Anforderungen und die Prüfergebnisse angegeben. Sobald das anwendbare Konformitätsverfahren abgeschlossen und die Konformität nachgewiesen ist, stellt der Hersteller die EU-Konformitätserklärung aus und bringt die CE-Kennzeichnung an. Die Behörden können Korrekturen verlangen und, wo dies gerechtfertigt ist, die Lieferung einschränken, Produkte zurückziehen oder einen Rückruf bestellen.</p></div></details>
+</div></div><p class="guide-ref"><a href="https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng">CRA Artikel 13, 28-32 und 54 · Anhänge I, III und VII</a></p></div></section>
+<section class="guide-chapter guide-tint" id="support"><div class="wrap guide-split"><div><h2>Unterstützung während des Betriebs</h2><p class="guide-context">Vulnerability Handling und Sicherheitsupdates</p></div><div><p class="intro">Eine Lieferantenberatung benennt eine Softwarekomponente. Der Flottenbetreiber kennt das installierte Switch-Modell. Die Verbindung dieser beiden Fakten erfordert eine Aufzeichnung dessen, was in jeder Firmware-Version ausgeliefert wird.</p><dl class="guide-ledger"><div><dt>Komponentennachweise</dt><dd>Eine maschinenlesbare Software-Materialienabrechnung (SBOM), die mindestens Abhängigkeiten auf höchster Ebene abdeckt, hilft dabei, potenziell betroffene Releases zu identifizieren. Ein Spiel beginnt eine Folgenabschätzung.</dd></div><div><dt>Sicherheitsunterstützung</dt><dd>Der Hersteller bestimmt den Supportzeitraum anhand der erwarteten Nutzung. Die reguläre Mindestdauer beträgt fünf Jahre. Ist die erwartete Nutzungsdauer kürzer, entspricht ihr der Supportzeitraum. Bei langlebiger Bahntechnik sind die tatsächlichen Einsatzbedingungen für die Begründung relevant.</dd></div><div><dt>Einsatz der Flotte</dt><dd>Der Hersteller handhabt Schwachstellen und stellt Sicherheitsupdates während des Supportzeitraums bereit. Der Betreiber kann die Installation um Wartungsfenster herum planen. Klare Versionsinformationen und Bereitstellungsanweisungen verbinden diese Verantwortlichkeiten.</dd></div></dl><p class="guide-ref"><a href="https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng">CRA Artikel 13 und Anhang I Teil II</a></p></div></div></section>
+<section class="guide-chapter dark" id="reporting"><div class="wrap"><div class="guide-split"><div><h2>Meldepflichten</h2><p class="guide-context">CRA Artikel 14</p></div><p class="intro">Für den Hersteller beginnt die Frist mit Kenntnis einer aktiv ausgenutzten Schwachstelle im Produkt oder eines schwerwiegenden Vorfalls mit Auswirkungen auf die Produktsicherheit. Ein Lieferantenhinweis allein belegt keinen dieser Auslöser.</p></div><ol class="clockline"><li><strong>24 Stunden</strong><b>Frühwarnmeldung</b><span>Geben Sie die Frühwarnung unverzüglich und spätestens 24 Stunden nach Kenntnis über die zentrale Meldeplattform ab.</span></li><li><strong>72 Stunden</strong><b>Sicherheitsanfälligkeit oder Störungsmeldung</b><span>Die Frist läuft ab Kenntnis. Die für das Ereignis erforderlichen Angaben sind beizufügen, soweit sie noch nicht übermittelt wurden.</span></li><li><strong>Abschlussbericht</strong><b>Zwei unterschiedliche Fristen</b><span><em>Aktiv ausgenutzte Schwachstelle</em>Innerhalb von 14 Tagen, nachdem eine Korrektur- oder Abhilfemaßnahme verfügbar ist.</span><span><em>Schwere Störung</em>Innerhalb eines Monats nach der Vorfallmeldung.</span></li></ol><p>Die Hersteller informieren auch die betroffenen Benutzer und gegebenenfalls alle Benutzer über das Ereignis und die Maßnahmen, die sie ergreifen können.</p><a class="text-link" href="https://digital-strategy.ec.europa.eu/en/policies/cra-reporting">Leitlinien der Kommission für die Berichterstattung über Ratingagenturen</a></div></section>
+<section class="guide-chapter paper" id="timeline"><div class="wrap guide-split"><div><h2>Geltungsbeginn der CRA-Pflichten</h2><p class="guide-context">Umstellung auf bestehende Produkte</p></div><div><ol class="guide-dates"><li><time datetime="2026-06-11">11. Juni 2026</time><p>Kapitel IV begann vorbehaltlich der Ausnahme nach Artikel 35 Absatz 1 mit der Anwendung auf die Notifizierung von Konformitätsbewertungsstellen.</p></li><li><time datetime="2026-09-11">11. September 2026</time><p>Die Meldepflichten für Hersteller nach Artikel 14 gelten auch für bereits auf dem EU-Markt befindliche Produkte im Anwendungsbereich.</p></li><li><time datetime="2027-12-11">11. Dezember 2027</time><p>Die wesentlichen Produkt- und Konformitätsanforderungen gelten. Erstreckt sich ein Flottenauftrag über diesen Stichtag, ist für jedes Exemplar das erstmalige Inverkehrbringen in der EU zu bestimmen.</p></li></ol><details class="guide-transition"><summary>Was ist mit einem bestehenden Switch-Modell?</summary><p>Für ein vor dem 11. Dezember 2027 in Verkehr gebrachtes Exemplar gelten die Hauptanforderungen grundsätzlich erst bei einer wesentlichen Änderung ab diesem Datum. Ein später geliefertes Exemplar desselben Modells kann ein anderes Datum des Inverkehrbringens haben. Maßgeblich sind die Auswirkungen der Änderung auf Zweckbestimmung oder Konformität.</p></details><p class="guide-ref"><a href="https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng">CRA Artikel 69 und 71</a></p></div></div></section>
+<section class="section paper" id="updates">
+<div class="wrap editorial">
+<div><h2>Regulatorische Entwicklungen</h2></div>
+<div class="news">
+<article>
+<p class="label"><time datetime="2026-11-19">19. November 2026</time> · Europäische Kommission</p>
+<h3>Erste europäische Norm zur Unterstützung der CRA</h3>
+<p>Die Kommission kündigte die Veröffentlichung eines Standards an, der allgemeine Grundsätze für Cybersicherheit über den gesamten Produktlebenszyklus hinweg abdeckt. Eisenbahnanbieter können diese Grundsätze verwenden, um Design zu organisieren und Beweise zu unterstützen. Überprüfen Sie das Amtsblatt, bevor Sie sich auf eine Norm für die Konformitätsvermutung verlassen.</p>
+<a class="text-link" href="https://digital-strategy.ec.europa.eu/en/news/first-european-standard-published-support-cyber-resilience-act">Lesen Sie das Update der Kommission</a>
+</article>
+<article>
+<p class="label"><time datetime="2026-09-11">11. September 2026</time> · ENISA</p>
+<h3>Single Reporting Platform startet</h3>
+<p>ENISA hat die Plattform für obligatorische CRA-Berichte ins Leben gerufen. Die Eisenbahnhersteller können diesen Meilenstein nutzen, um zu bestätigen, wer ein meldepflichtiges Ereignis bewertet, die Benachrichtigung vorbereitet und innerhalb der geltenden Frist einreicht.</p>
+<a class="text-link" href="https://www.enisa.europa.eu/news/the-cra-single-reporting-platform-is-launched">Lesen Sie die ENISA-Ankündigung</a>
+</article>
+</div>
+</div>
+</section>
+<section class="section dark compact-section">
+<div class="wrap editorial"><h2>Wenden Sie die CRA auf Ihr Produkt an.</h2><div class="actions"><a class="button button-primary" href="../../de/contact/?service=assessment">Diskutieren Sie Ihr Produkt</a><a class="text-link" href="../../de/services/#self-check">Probieren Sie den Readiness Self-Check aus</a></div></div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="wrap footer-inner">
+<a aria-label="RailFortis nach Hause" class="footer-brand" href="../../de/"><img alt="RailFortis — Eisenbahn-Cybersicherheit und -Compliance" src="../../assets/RailFortis-primary-reversed.svg" width="270"/></a>
+<nav aria-label="Fußnavigation" class="footer-nav">
+<h2>Übersicht</h2>
+<div class="footer-links">
+<a href="../../de/">Startseite</a>
+<a href="../../de/services/">Leistungen</a>
+<a aria-current="page" href="../../de/cra-briefing/">CRA-Leitfaden</a>
+<a href="../../de/contact/">Kontakt</a>
+</div>
+</nav>
+<div class="footer-contact">
+<h2>Kontakt</h2>
+<address><a href="mailto:contact@railfortis.eu">contact@railfortis.eu</a><span>Prag, Tschechische Republik</span></address>
+</div>
+</div>
+</footer>
+</body>
+</html>

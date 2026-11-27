@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+
+<html lang="cs">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Ilustrovaný návod k zákonu o kybernetické odolnosti pro výrobce železnic a aktualizace z institucí EU." name="description"/>
+<meta content="noindex" name="robots"/>
+<meta content="#123B3D" name="theme-color"/>
+<meta content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'" http-equiv="Content-Security-Policy"/>
+<title>RailFortis | Průvodce CRA</title>
+<link href="../../favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="../../favicon.ico" rel="icon" sizes="any"/>
+<link href="../../apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="../../assets/site.css" rel="stylesheet"/>
+<link href="../../assets/guide.css" rel="stylesheet"/>
+<link href="../../cra-briefing/" hreflang="en" rel="alternate"/><link href="../../tr/cra-briefing/" hreflang="tr" rel="alternate"/><link href="../../cs/cra-briefing/" hreflang="cs" rel="alternate"/><link href="../../de/cra-briefing/" hreflang="de" rel="alternate"/><script class="locale-script" defer="" src="../../assets/language.js"></script></head>
+<body>
+<a class="skip" href="#main">Přeskočit na obsah</a>
+<header class="site-header">
+<div class="wrap header-inner">
+<a aria-label="RailFortis doma" class="brand" href="../../cs/">
+<picture>
+<source media="(max-width: 50rem)" srcset="../../assets/RailFortis-compact-reversed.svg"/>
+<img alt="RailFortis - Železniční kybernetická bezpečnost a soulad" src="../../assets/RailFortis-primary-reversed.svg" width="320"/>
+</picture>
+</a>
+<nav aria-label="Hlavní navigace">
+<a href="../../cs/">Úvod</a>
+<a href="../../cs/services/">Služby</a>
+<a aria-current="page" href="../../cs/cra-briefing/">Průvodce CRA</a>
+<a href="../../cs/contact/">Kontakt</a>
+</nav>
+<details class="language-menu"><summary>Čeština</summary><div class="language-options"><a href="../../cra-briefing/" hreflang="en" lang="en">English</a><a href="../../tr/cra-briefing/" hreflang="tr" lang="tr">Türkçe</a><a aria-current="true" href="../../cs/cra-briefing/" hreflang="cs" lang="cs">Čeština</a><a href="../../de/cra-briefing/" hreflang="de" lang="de">Deutsch</a></div></details></div>
+</header>
+<main id="main" tabindex="-1">
+<section class="guide-cover dark" id="product-guide"><div class="wrap guide-split"><div><p class="label">Průvodce železničními produkty</p><h1>Akt o kybernetické odolnosti v železničním průmyslu</h1><p class="intro">Palubní vypínač Ethernet může strávit roky v provozu po svém prvním prodeji v EU. Co musí výrobce před vydáním prokázat a co se stane, když dodavatel o pět let později nahlásí zranitelnost?</p><a class="text-link" href="#scope">Následujte přepínač přes CRA ↓</a></div><figure class="rail-figure">
+<div class="drawing">
+<img alt="Boční výška osobního vlaku. Měděné vedení spojuje zvýrazněný palubní spínač Ethernet s rozšířeným výhledem na jeho kryt a konektory. Rozbitá krabice identifikuje firmware." height="514" src="../../assets/railway-switch.svg" width="720"/>
+<span aria-hidden="true" class="drawing-title">Palubní ethernetový přepínač</span>
+<span aria-hidden="true" class="drawing-firmware">Firmware</span>
+<span aria-hidden="true" class="drawing-boundary">Hranice dodavatele</span>
+</div>
+<figcaption>Ilustrativní vlaková síť. Přepínač a jeho firmware tvoří příklad hranice výrobků dodavatele.</figcaption>
+</figure></div></section>
+<nav aria-label="Obsah průvodce" class="guide-index"><div class="wrap"><a href="#scope">Rozsah produktu a odpovědnosti</a><a href="#evidence">Posuzování shody</a><a href="#support">Podpora v rámci služeb</a><a href="#reporting">Oznamovací povinnosti</a><a href="#timeline">Termíny použitelnosti CRA</a><a href="#updates">Novinky v předpisech</a></div></nav>
+<section class="guide-chapter paper" id="scope"><div class="wrap guide-split"><div><h2>Rozsah produktu a odpovědnosti</h2><p class="guide-context">Přístup na trh EU</p></div><div><p class="intro">Začněte s tím, co zákazník kupuje. V tomto případě dodavatel prodává řízený palubní přepínač pod svým vlastním jménem. Jeho rozhraní firmware a management je součástí hodnoceného produktu.</p><p>CRA zahrnuje hardware a software zpřístupněný na trhu EU, jehož zamýšlené nebo rozumně předvídatelné použití zahrnuje přímé nebo nepřímé datové připojení ke zařízení nebo síti. Uzavřená vlaková síť se může kvalifikovat. Kontrolovat vyloučení a úlohu každého hospodářského subjektu pro skutečné ujednání o dodávkách.</p><div class="guide-pair"><div><h3>CRA · výrobek</h3><p>Výrobce je odpovědný za bezpečnost a shodnost spínače. Podnikání dodávající výrobek pod svým vlastním jménem nebo jeho podstatnou změnou může převzít povinnosti výrobce.</p></div><div><h3>NIS2 · organizace</h3><p>Železniční podnik nebo provozovatel infrastruktury může mít podle vnitrostátních právních předpisů povinnosti týkající se provozní odolnosti a rizika pro dodavatele. Nabídka se proto může ptát na kontakty nebo kontinuitu. Smlouva sama o sobě neurčuje status dodavatele NIS2.</p></div></div><p class="guide-ref"><a href="https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng">CRA články 2, 3 a 21</a> · <a href="https://digital-strategy.ec.europa.eu/en/policies/nis2-directive">Oblast působnosti NIS2 a vnitrostátní provádění</a></p></div></div></section>
+<section class="guide-chapter paper" id="evidence"><div class="wrap"><div class="guide-split"><div><h2>Posuzování shody</h2><p class="guide-context">Technická dokumentace a označení CE</p></div><p class="intro">Předpokládejme, že by neoprávněná změna konfigurace mohla přerušit komunikaci na palubě. Technická dokumentace by měla vysvětlit, proč na tom záleží, jak jej spínač omezuje a jaké důkazy podporují tvrzení o dodávaném firmwaru.</p></div>
+<figure class="process"><figcaption>Jedno riziko sledované pomocí řízeného uvolnění spínače</figcaption><ol><li><b>Provozní kontext</b><span>Pracovníci údržby konfigurují přepínač v depu.</span></li><li><b>Rozhodnutí o bezpečnosti</b><span>Konfiguraci sítě mohou změnit pouze povolené role.</span></li><li><b>Ověřování</b><span>Datovaná kontrola zaznamenává, zda uživatel může měnit nastavení pouze pro čtení.</span></li><li><b>Vydání důkazů</b><span>Technický soubor spojuje výsledek s verzí firmware a zbývajícími omezeními.</span></li></ol></figure>
+<figure class="phase-map"><figcaption>Pokud práce spadá do železničního produktového programu</figcaption><table><thead><tr><th scope="col">Workstream</th><th scope="col">Návrh</th><th scope="col">Uvolnit</th><th scope="col">Ve službě</th></tr></thead><tbody>
+<tr><th scope="row">Hodnocení rizik</th><td>Vzor</td><td>Ověřit</td><td>Obnovit</td></tr>
+<tr><th scope="row">Technická dokumentace</th><td>Budovat</td><td>Výchozí</td><td>Aktualizovat</td></tr>
+<tr><th scope="row">Bezpečnostní podpora</th><td>Plán</td><td>Zveřejnit pojmy</td><td>Udržovat</td></tr>
+</tbody></table><p>Ilustrativní pracovní proudy pro jednu spínací rodinu. Nová verze firmwaru může poslat změnu zpět prostřednictvím přezkumu rizik a ověření.</p></figure>
+<div class="guide-split"><h3>Rozhodnutí týkající se označení CE</h3><div class="accordion">
+<details open=""><summary>Co vyžaduje příloha I?</summary><div class="detail-body"><p>Část I se zabývá bezpečností výrobků. Pro přepínač mohou relevantní volby zahrnovat bezpečné chyby, kontrolu přístupu, dostupnost a bezpečné aktualizace. Část II se zabývá tím, jak výrobce zvládá zranitelnost. Zaznamenejte, jak posouzení rizik informuje příslušné požadavky, včetně důvodů pro každý požadavek považovaný za nepoužitelný.</p></div></details>
+<details><summary>Kdy se mění vyhodnocovací cesta?</summary><div class="detail-body"><p>Příloha III řadí síťové přepínače do třídy I. Prováděcí nařízení popisuje přepínače, které předávají pakety a mají rovinu správy. Rozhoduje základní funkce dodávaného produktu. Samotný ethernetový port pro zařazení nestačí.</p><p>U produktů třídy I lze vnitřní kontrolu použít za podmínek článku 32 při plném pokrytí příslušných požadavků uvedenými prostředky. Pokud tyto podmínky splněny nejsou, je pro dotčené požadavky nutné externí posouzení. Schválení bezpečnosti železničního zařízení má jiný účel.</p><a href="https://eur-lex.europa.eu/eli/reg_impl/2025/2392/oj/eng">Technické popisy kategorií výrobků v EU</a></div></details>
+<details><summary>Co je součástí rozhodnutí o propuštění?</summary><div class="detail-body"><p>Technická dokumentace označuje výrobek, návrh, posouzení rizik, příslušné požadavky a výsledky ověřování. Po dokončení příslušného postupu shody a prokázání shody vypracuje výrobce EU prohlášení o shodě a připojí označení CE. Orgány mohou požadovat opravy a v odůvodněných případech omezit dodávky, stahovat produkty nebo nařídit stažení.</p></div></details>
+</div></div><p class="guide-ref"><a href="https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng">CRA články 13, 28-32 a 54 · Přílohy I, III a VII</a></p></div></section>
+<section class="guide-chapter guide-tint" id="support"><div class="wrap guide-split"><div><h2>Podpora v rámci služeb</h2><p class="guide-context">Zpracování zranitelnosti a aktualizace zabezpečení</p></div><div><p class="intro">Dodavatel jmenuje softwarovou komponentu. Provozovatel vozového parku zná nainstalovaný model přepínače. Spojení těchto dvou skutečností vyžaduje záznam o tom, co bylo dodáno v každém vydání firmwaru.</p><dl class="guide-ledger"><div><dt>Důkazy o součástech</dt><dd>Mechanicky čitelný programový list materiálů (SBOM), který pokrývá alespoň závislost na nejvyšší úrovni, pomáhá identifikovat potenciálně postižené úniky. Shoda začíná s posouzením dopadu.</dd></div><div><dt>Bezpečnostní podpora</dt><dd>Výrobce stanoví dobu podpory s ohledem na očekávané používání. Obvyklé minimum je pět let. U produktu s kratší očekávanou dobou používání odpovídá podpora této době. U železničních zařízení s dlouhou životností je třeba délku podpory odůvodnit provozními podmínkami.</dd></div><div><dt>Rozmístění loďstva</dt><dd>Výrobce se zabývá zranitelností a poskytuje bezpečnostní aktualizace v průběhu období podpory. Provozovatel může naplánovat instalaci kolem oken údržby. Tyto odpovědnosti jsou spojeny jasnými informacemi o verzi a pokyny pro nasazení.</dd></div></dl><p class="guide-ref"><a href="https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng">CRA článek 13 a příloha I část II</a></p></div></div></section>
+<section class="guide-chapter dark" id="reporting"><div class="wrap"><div class="guide-split"><div><h2>Oznamovací povinnosti</h2><p class="guide-context">CRA Článek 14</p></div><p class="intro">Lhůta výrobci běží od chvíle, kdy se dozví o aktivně zneužívané zranitelnosti produktu nebo o závažném incidentu s dopadem na jeho bezpečnost. Samotné upozornění dodavatele žádnou z těchto skutečností neprokazuje.</p></div><ol class="clockline"><li><strong>24 hodin</strong><b>Předčasné varování</b><span>Prostřednictvím jednotné platformy podejte včasné varování bez zbytečného odkladu, nejpozději do 24 hodin od zjištění události.</span></li><li><strong>72 hodin</strong><b>Oznámení o zranitelnosti nebo mimořádné události</b><span>Lhůta běží od okamžiku zjištění události. Oznámení obsahuje požadované informace podle typu události, pokud již nebyly poskytnuty.</span></li><li><strong>Závěrečná zpráva</strong><b>Dva různé termíny</b><span><em>Aktivně zneužívaná zranitelnost</em>Do 14 dnů od zpřístupnění nápravného opatření nebo opatření ke zmírnění dopadů.</span><span><em>Závažný incident</em>Do jednoho měsíce od podání oznámení o incidentu.</span></li></ol><p>Výrobci rovněž informují uživatele, kteří mají dopad, a případně všechny uživatele o události a opatřeních, která mohou přijmout.</p><a class="text-link" href="https://digital-strategy.ec.europa.eu/en/policies/cra-reporting">Pokyny Komise k podávání zpráv o ratingových agenturách</a></div></section>
+<section class="guide-chapter paper" id="timeline"><div class="wrap guide-split"><div><h2>Termíny použitelnosti CRA</h2><p class="guide-context">Přechodná opatření pro stávající výrobky</p></div><div><ol class="guide-dates"><li><time datetime="2026-06-11">11. června 2026</time><p>Kapitola IV se začala vztahovat na oznámení subjektů posuzování shody s výhradou výjimky podle čl.35 odst.1.</p></li><li><time datetime="2026-09-11">11. září 2026</time><p>Začala platit oznamovací povinnost výrobců podle článku 14, a to i pro dotčené produkty již uvedené na trh EU.</p></li><li><time datetime="2027-12-11">11. prosince 2027</time><p>Začínají platit hlavní požadavky na produkt a posouzení shody. U dodávky pro vozový park, která toto datum překračuje, určete první uvedení každého kusu na trh EU.</p></li></ol><details class="guide-transition"><summary>A co stávající model vypínače?</summary><p>Na kus uvedený na trh před 11. prosincem 2027 se hlavní požadavky zpravidla vztahují jen tehdy, pokud od tohoto data projde podstatnou změnou. U dalšího kusu téhož modelu může být datum uvedení na trh jiné. Posuzuje se dopad změny na určený účel či shodu.</p></details><p class="guide-ref"><a href="https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng">CRA články 69 a 71</a></p></div></div></section>
+<section class="section paper" id="updates">
+<div class="wrap editorial">
+<div><h2>Novinky v předpisech</h2></div>
+<div class="news">
+<article>
+<p class="label"><time datetime="2026-11-19">19. listopadu 2026</time> · Evropská komise</p>
+<h3>První evropská norma na podporu CRA</h3>
+<p>Komise oznámila zveřejnění normy zahrnující obecné zásady kybernetické bezpečnosti v celém životním cyklu výrobku. Dodavatelé železnic mohou tyto zásady použít k organizaci návrhu a podpoře důkazů. Před tím, než se spoléháte na normu pro případnou domněnku shody, zkontrolujte Úřední věstník.</p>
+<a class="text-link" href="https://digital-strategy.ec.europa.eu/en/news/first-european-standard-published-support-cyber-resilience-act">Přečtěte si aktualizaci Komise</a>
+</article>
+<article>
+<p class="label"><time datetime="2026-09-11">11. září 2026</time> · ENISA</p>
+<h3>Spuštění jednotné platformy pro podávání zpráv</h3>
+<p>ENISA zahájila platformu pro povinné zprávy CRA. Výrobci železnic mohou tento milník použít k potvrzení toho, kdo vyhodnotí oznamovanou událost, připraví oznámení a předloží jej ve stanovené lhůtě.</p>
+<a class="text-link" href="https://www.enisa.europa.eu/news/the-cra-single-reporting-platform-is-launched">Přečtěte si oznámení ENISA</a>
+</article>
+</div>
+</div>
+</section>
+<section class="section dark compact-section">
+<div class="wrap editorial"><h2>Aplikujte CRA na Váš výrobek.</h2><div class="actions"><a class="button button-primary" href="../../cs/contact/?service=assessment">Diskutujte o svém produktu</a><a class="text-link" href="../../cs/services/#self-check">Zkuste připravenost sebekontrolu</a></div></div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="wrap footer-inner">
+<a aria-label="RailFortis doma" class="footer-brand" href="../../cs/"><img alt="RailFortis - Železniční kybernetická bezpečnost a soulad" src="../../assets/RailFortis-primary-reversed.svg" width="270"/></a>
+<nav aria-label="Navigace pro footer" class="footer-nav">
+<h2>Rozcestník</h2>
+<div class="footer-links">
+<a href="../../cs/">Úvod</a>
+<a href="../../cs/services/">Služby</a>
+<a aria-current="page" href="../../cs/cra-briefing/">Průvodce CRA</a>
+<a href="../../cs/contact/">Kontakt</a>
+</div>
+</nav>
+<div class="footer-contact">
+<h2>Kontakt</h2>
+<address><a href="mailto:contact@railfortis.eu">contact@railfortis.eu</a><span>Praha, Česká republika</span></address>
+</div>
+</div>
+</footer>
+</body>
+</html>
