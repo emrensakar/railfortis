@@ -39,7 +39,7 @@
 <div class="wrap contact-grid">
 <div class="contact-lead">
 <h1>Contact RailFortis</h1>
-<p class="intro">What’s the railway product or compliance question on your desk? A sentence or two is enough to start.</p>
+<p class="intro">Tell us about your railway product or compliance question.</p>
 <div class="direct-contact">
 <h2>Email RailFortis directly</h2>
 <a href="mailto:contact@railfortis.eu">contact@railfortis.eu</a>
@@ -48,30 +48,27 @@
 </div>
 <div class="enquiry">
 <h2>Write an enquiry</h2>
-<p class="form-notice" id="delivery"><strong>Form delivery is not configured in this preview.</strong> Prepare a draft here, then copy it into an email.</p>
+<p class="form-notice" id="delivery">Email delivery is not configured. Prepare a draft to copy into your email app.</p>
 <noscript><p>To enquire, email <a href="mailto:contact@railfortis.eu">contact@railfortis.eu</a>.</p></noscript>
-<form aria-describedby="delivery" hidden="" id="enquiry-form">
-<label for="service">Topic <span>(optional)</span></label>
-<div class="select-wrap"><select id="service" name="service">
+<form aria-describedby="delivery" hidden id="enquiry-form">
+<div class="contact-fields">
+<div><label for="name">Name</label><input id="name" name="name" autocomplete="name" maxlength="140" pattern=".*\S.*" required></div>
+<div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" maxlength="254" required></div>
+<div><label for="company">Company <span>(optional)</span></label><input id="company" name="company" autocomplete="organization" maxlength="140"></div>
+<div><label for="service">Topic <span>(optional)</span></label>
+<div class="select-wrap"><select id="service" name="topic">
 <option value="unsure">General enquiry / I’m unsure</option>
 <option value="assessment">CRA Assessment &amp; Release Readiness</option>
 <option value="reporting">CRA Reporting &amp; Incident Response Planning</option>
 <option value="nis2">NIS2 Readiness &amp; Supplier Assurance</option>
-</select></div>
-<label for="message">How can we help? <span>(required)</span></label>
+</select></div></div>
+<div class="contact-message"><label for="message">Message</label>
 <p class="field-note" hidden="" id="check-context"></p>
-<p class="field-note" id="message-note">A short question is enough. Please leave out confidential details.</p>
-<textarea aria-describedby="message-note" id="message" maxlength="2500" name="message" placeholder="For example, we’re releasing an onboard switch in the EU. Which CRA requirements apply?" required="" rows="3"></textarea>
-<div class="field-grid">
-<div><label for="first-name">First name <span>(required)</span></label><input autocomplete="given-name" id="first-name" maxlength="140" name="givenName" pattern=".*\S.*" required=""/></div>
-<div><label for="surname">Surname <span>(required)</span></label><input autocomplete="family-name" id="surname" maxlength="140" name="familyName" pattern=".*\S.*" required=""/></div>
-<div><label for="email">Your reply email <span>(required)</span></label><input autocomplete="email" id="email" maxlength="254" name="email" required="" type="email"/></div>
-<div><label for="organisation">Organisation <span>(optional)</span></label><input autocomplete="organization" id="organisation" maxlength="140"/></div>
-<div><label for="timing">Target date or milestone <span>(optional)</span></label><input id="timing" maxlength="140"/></div>
-<div><label for="telephone">Telephone <span>(optional)</span></label><input autocomplete="tel" id="telephone" maxlength="64" name="telephone" type="tel"/></div>
+<textarea id="message" name="message" rows="4" maxlength="2500" required></textarea></div>
 </div>
 <button class="button button-primary" type="submit">Prepare enquiry</button>
 </form>
+<p role="status" id="delivery-status"></p>
 <section aria-labelledby="draft-title" class="draft" hidden="" id="draft-panel">
 <h3 id="draft-title" tabindex="-1">Your enquiry draft</h3>
 <label for="draft">Review or edit your message</label>

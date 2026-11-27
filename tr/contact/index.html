@@ -39,7 +39,7 @@
 <div class="wrap contact-grid">
 <div class="contact-lead">
 <h1>RailFortis ile iletişime geçin</h1>
-<p class="intro">Hangi demiryolu ürünü veya uygunluk konusu üzerinde çalışıyorsunuz? Bir iki cümleyle anlatmanız yeterli.</p>
+<p class="intro">Demiryolu ürününüzü veya mevzuata uyumla ilgili sorunuzu bize anlatın.</p>
 <div class="direct-contact">
 <h2>Doğrudan e-posta gönderin</h2>
 <a href="mailto:contact@railfortis.eu">contact@railfortis.eu</a>
@@ -48,30 +48,27 @@
 </div>
 <div class="enquiry">
 <h2>Bize yazın</h2>
-<p class="form-notice" id="delivery"><strong>Bu önizlemede form gönderimi yapılandırılmamıştır.</strong> Taslağı burada hazırlayıp bir e-postaya kopyalayabilirsiniz.</p>
+<p class="form-notice" id="delivery">E-posta gönderimi yapılandırılmadı. E-posta uygulamanıza kopyalamak için taslak hazırlayabilirsiniz.</p>
 <noscript><p>Enquire, e-posta <a href="mailto:contact@railfortis.eu">contact@railfortis.eu</a>.</p></noscript>
 <form aria-describedby="delivery" hidden="" id="enquiry-form">
-<label for="service">Topic <span>(isteğe bağlı)</span></label>
-<div class="select-wrap"><select id="service" name="service">
+<div class="contact-fields">
+<div><label for="name">Ad soyad</label><input autocomplete="name" id="name" maxlength="140" name="name" pattern=".*\S.*" required=""/></div>
+<div><label for="email">E-posta</label><input autocomplete="email" id="email" maxlength="254" name="email" required="" type="email"/></div>
+<div><label for="company">Şirket <span>(isteğe bağlı)</span></label><input autocomplete="organization" id="company" maxlength="140" name="company"/></div>
+<div><label for="service">Topic <span>(isteğe bağlı)</span></label>
+<div class="select-wrap"><select id="service" name="topic">
 <option value="unsure">Genel talep / Emin değilim</option>
 <option value="assessment">CRA değerlendirmesi ve pazara çıkış hazırlığı</option>
 <option value="reporting">CRA bildirimleri ve olaya müdahale planlaması</option>
 <option value="nis2">NIS2 hazırlığı ve tedarikçi güvencesi</option>
-</select></div>
-<label for="message">Size nasıl yardımcı olabiliriz? <span>(zorunlu)</span></label>
+</select></div></div>
+<div class="contact-message"><label for="message">Mesaj</label>
 <p class="field-note" hidden="" id="check-context"></p>
-<p class="field-note" id="message-note">Kısa bir açıklama yeterli. Lütfen gizli bilgi paylaşmayın.</p>
-<textarea aria-describedby="message-note" id="message" maxlength="2500" name="message" placeholder="Örneğin, AB pazarına tren içi bir ağ anahtarı sunacağız. Hangi CRA gereklilikleri geçerli?" required="" rows="3"></textarea>
-<div class="field-grid">
-<div><label for="first-name">Ad <span>(zorunlu)</span></label><input autocomplete="given-name" id="first-name" maxlength="140" name="givenName" pattern=".*\S.*" required=""/></div>
-<div><label for="surname">Soyad <span>(zorunlu)</span></label><input autocomplete="family-name" id="surname" maxlength="140" name="familyName" pattern=".*\S.*" required=""/></div>
-<div><label for="email">Yanıt için e-posta adresiniz <span>(zorunlu)</span></label><input autocomplete="email" id="email" maxlength="254" name="email" required="" type="email"/></div>
-<div><label for="organisation">Kuruluş <span>(isteğe bağlı)</span></label><input autocomplete="organization" id="organisation" maxlength="140"/></div>
-<div><label for="timing">Hedef tarihi veya kilometre taşı <span>(isteğe bağlı)</span></label><input id="timing" maxlength="140"/></div>
-<div><label for="telephone">Telefon Telefon <span>(isteğe bağlı)</span></label><input autocomplete="tel" id="telephone" maxlength="64" name="telephone" type="tel"/></div>
+<textarea id="message" maxlength="2500" name="message" required="" rows="4"></textarea></div>
 </div>
 <button class="button button-primary" type="submit">Talep taslağı oluştur</button>
 </form>
+<p id="delivery-status" role="status"></p>
 <section aria-labelledby="draft-title" class="draft" hidden="" id="draft-panel">
 <h3 id="draft-title" tabindex="-1">Talep taslağınız</h3>
 <label for="draft">Yorum yapın veya mesajınızı düzenleyin</label>

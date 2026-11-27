@@ -39,7 +39,7 @@
 <div class="wrap contact-grid">
 <div class="contact-lead">
 <h1>Kontaktujte RailFortis</h1>
-<p class="intro">Jaký je železniční produkt nebo otázka shody na vašem stole? Jedna nebo dvě věty stačí na začátek.</p>
+<p class="intro">Napište nám o svém železničním produktu nebo se zeptejte na požadavky předpisů.</p>
 <div class="direct-contact">
 <h2>E-mail RailFortis přímo</h2>
 <a href="mailto:contact@railfortis.eu">contact@railfortis.eu</a>
@@ -48,30 +48,27 @@
 </div>
 <div class="enquiry">
 <h2>Napište nám</h2>
-<p class="form-notice" id="delivery"><strong>Odesílání formuláře není v této ukázce nastaveno.</strong> Zde připravíte koncept a zkopírujete jej do e-mailu.</p>
+<p class="form-notice" id="delivery">Odesílání e-mailů není nastaveno. Připravte si koncept a zkopírujte jej do e-mailové aplikace.</p>
 <noscript><p>Chcete-li se zeptat, e-mail <a href="mailto:contact@railfortis.eu">contact@railfortis.eu</a>.</p></noscript>
 <form aria-describedby="delivery" hidden="" id="enquiry-form">
-<label for="service">Téma <span>(nepovinné)</span></label>
-<div class="select-wrap"><select id="service" name="service">
+<div class="contact-fields">
+<div><label for="name">Jméno a příjmení</label><input autocomplete="name" id="name" maxlength="140" name="name" pattern=".*\S.*" required=""/></div>
+<div><label for="email">E-mail</label><input autocomplete="email" id="email" maxlength="254" name="email" required="" type="email"/></div>
+<div><label for="company">Společnost <span>(nepovinné)</span></label><input autocomplete="organization" id="company" maxlength="140" name="company"/></div>
+<div><label for="service">Téma <span>(nepovinné)</span></label>
+<div class="select-wrap"><select id="service" name="topic">
 <option value="unsure">Obecný dotaz / Nejsem si jistý či jistá</option>
 <option value="assessment">Posouzení podle CRA a příprava na uvedení na trh</option>
 <option value="reporting">Hlášení podle CRA a plánování reakce na incidenty</option>
 <option value="nis2">Připravenost na NIS2 a prověřování dodavatelů</option>
-</select></div>
-<label for="message">S čím vám můžeme pomoci? <span>(povinné)</span></label>
+</select></div></div>
+<div class="contact-message"><label for="message">Zpráva</label>
 <p class="field-note" hidden="" id="check-context"></p>
-<p class="field-note" id="message-note">Krátká otázka stačí. Prosím, vynechte důvěrné informace.</p>
-<textarea aria-describedby="message-note" id="message" maxlength="2500" name="message" placeholder="Například uvádíme na trh EU palubní síťový přepínač. Jaké požadavky CRA se na něj vztahují?" required="" rows="3"></textarea>
-<div class="field-grid">
-<div><label for="first-name">Jméno <span>(povinné)</span></label><input autocomplete="given-name" id="first-name" maxlength="140" name="givenName" pattern=".*\S.*" required=""/></div>
-<div><label for="surname">Příjmení <span>(povinné)</span></label><input autocomplete="family-name" id="surname" maxlength="140" name="familyName" pattern=".*\S.*" required=""/></div>
-<div><label for="email">E-mail pro odpověď <span>(povinné)</span></label><input autocomplete="email" id="email" maxlength="254" name="email" required="" type="email"/></div>
-<div><label for="organisation">Organizace <span>(nepovinné)</span></label><input autocomplete="organization" id="organisation" maxlength="140"/></div>
-<div><label for="timing">Cílové datum nebo milník <span>(nepovinné)</span></label><input id="timing" maxlength="140"/></div>
-<div><label for="telephone">Telefon <span>(nepovinné)</span></label><input autocomplete="tel" id="telephone" maxlength="64" name="telephone" type="tel"/></div>
+<textarea id="message" maxlength="2500" name="message" required="" rows="4"></textarea></div>
 </div>
 <button class="button button-primary" type="submit">Připravit dotaz</button>
 </form>
+<p id="delivery-status" role="status"></p>
 <section aria-labelledby="draft-title" class="draft" hidden="" id="draft-panel">
 <h3 id="draft-title" tabindex="-1">Váš vyšetřovací návrh</h3>
 <label for="draft">Recenze nebo úprava vaší zprávy</label>

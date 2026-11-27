@@ -1,3 +1,4 @@
+import { configureDelivery } from "../../assets/contact-delivery.js";
 import { readDecision, planText } from "./decision-check.js";
 import { choices, services } from "./check-options.js";
 import { readEvidence, products, orderedAreas, evidenceStates, actionText } from "./evidence.js";
@@ -8,6 +9,7 @@ const message = document.querySelector("#message");
 const panel = document.querySelector("#draft-panel");
 const draft = document.querySelector("#draft");
 const status = document.querySelector("#copy-status");
+const deliver = configureDelivery(form);
 const query = new URLSearchParams(window.location.search);
 
 const selectedService = query.get("service");
@@ -37,7 +39,7 @@ message.addEventListener("input", () => message.setCustomValidity(""));
 form.addEventListener("input", () => {
   panel.hidden = true;
 });
-form.addEventListener("submit", event => {
+form.addEventListener("submit", async event => {
   event.preventDefault();
   if (!message.value.trim()) {
     message.setCustomValidity("Lütfen ürününüzü veya sorunuzu tarif edin.");
@@ -52,7 +54,7 @@ form.addEventListener("submit", event => {
     "",
     message.value.trim(),
     "",
-    "Ad: " + form.elements.givenName.value.trim() + " " + form.elements.familyName.value.trim(),
+    "Ad: " + form.elements.namedItem("name").value.trim(),
     "Yanıt için e-posta: " + form.elements.email.value.trim(),
   ];
   if (!decisionPlan && review) {
@@ -66,18 +68,15 @@ form.addEventListener("submit", event => {
     lines.push("", "Self-check cevapları", ...labels.map((label, index) => label + ": " + selectedChoices[index]));
   }
 
-  const optionalFields = [
-    ["organisation", "Kuruluş"], ["timing", "Hedef tarihi veya kilometre taşı"],
-    ["telephone", "Telefon Telefon"],
-  ];
-  const optionalLines = optionalFields.flatMap(([id, label]) => {
-    const value = document.getElementById(id).value.trim();
-    return value ? [label + ": " + value] : [];
-  });
-  if (optionalLines.length) lines.push("", ...optionalLines);
+  const company = form.elements.company.value.trim();
+  if (company) lines.push("Şirket: " + company);
 
   draft.value = lines.join("\n");
   status.textContent = "";
+  if (deliver && await deliver({ ...Object.fromEntries(new FormData(form)), locale: document.documentElement.lang, enquiry: draft.value })) {
+    panel.hidden = true;
+    return;
+  }
   panel.hidden = false;
   document.querySelector("#draft-title").focus();
 });
