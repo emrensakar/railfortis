@@ -1,11 +1,13 @@
 # Contact form delivery
 
-GitHub Pages hosts the form and its browser code. The endpoint setting in `assets/contact-delivery.js` is empty. In this mode the form prepares an editable local draft. Visitors can copy the draft and send it from their own email application.
+Cloudflare Pages serves the static site and functions/api/contact.js handles POST /api/contact.
+Production secrets: RESEND_API_KEY (sending-only for forms.railfortis.eu) and TURNSTILE_SECRET_KEY.
+The public Turnstile site key is in assets/contact-delivery.js. Allowed hostnames are railfortis.eu and www.railfortis.eu; action is contact.
 
-## Required setup
+Messages go through Resend from website@forms.railfortis.eu to contact@railfortis.eu. The validated visitor email is Reply-To. Recipient and sender are fixed on the server. No secret is stored in this repository.
 
-1. Deploy an HTTPS POST endpoint and connect it to an email provider. Configure provider credentials, a verified sender domain and the destination mailbox on the server. Use the validated visitor email as Reply-To.
-2. Accept JSON containing name, email, company, topic, message, locale and enquiry (the formatted draft including any self-check context). Validate field types and lengths, enforce request limits and implement abuse protection. Keep recipients and sender addresses under server control.
-3. Deduplicate retries using the Idempotency-Key request header. Associate that key with the provider's message ID. Verify provider delivery events on the server. Return HTTP 200 with JSON containing status equal to delivered and requestId equal to the original key only once the provider confirms delivery to the recipient mail server. Provider acceptance or queueing alone is insufficient. Return 202 while pending. Repeated requests with the same key should retrieve the current state without sending a second email.
-4. Set the endpoint URL in the shared delivery module. For a separate origin, allow the production site origin via CORS, including OPTIONS, POST, Content-Type and Idempotency-Key. Add that exact HTTPS origin to connect-src in the CSP on all four contact pages and any hosting-level CSP.
-5. Test real mailbox receipt, failure and timeout before launch. The browser waits up to 15 seconds and offers the draft when confirmation is unavailable. No real-delivery credentials or mailbox verification are included in this repository.
+The endpoint limits body size and field lengths, checks Origin and validates Turnstile on the server, including hostname and action. Resend receives a stable Idempotency-Key for retries of identical submissions (within Resend's idempotency retention period). Tokens are reset after every attempt. No enquiry contents are logged by this code.
+
+HTTP 202 with status accepted and matching requestId means Resend accepted the message, not that it reached the inbox. All four languages show a queued status and explain that delivery is unconfirmed. This replaces the earlier unimplemented delivery-webhook contract. Provider errors, verification errors and network timeouts retain an editable email draft. The production site requires a real submission and inbox/reply test after deployment; mocked tests do not establish deliverability.
+
+_routes.json limits Functions execution to /api/contact. All four contact pages permit the Turnstile script and frame in their CSP. The endpoint is same-origin; no CORS configuration is needed. Local and hosted previews use the editable draft flow. The security widget and send action are enabled only on the two production HTTPS origins.
