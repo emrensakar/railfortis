@@ -1,10 +1,10 @@
 const endpoint = '/api/contact';
 const sitekey = '0x4AAAAAAGpOUnWWpPKVlxbN';
 const copy = {
-  en: ['Send enquiry', 'Sending…', 'Your enquiry is queued for sending. Email delivery is still unconfirmed.', 'We couldn’t confirm submission. Please try again or email us at ', 'Checking security… Your enquiry will send automatically.'],
-  tr: ['Talebi gönder', 'Gönderiliyor…', 'Talebiniz gönderim sırasına alındı. E-postanın teslimi henüz doğrulanmadı.', 'Gönderim doğrulanamadı. Lütfen tekrar deneyin veya bize e-posta gönderin: ', 'Güvenlik kontrol ediliyor… Talebiniz otomatik gönderilecek.'],
-  cs: ['Odeslat dotaz', 'Odesílání…', 'Váš dotaz čeká na odeslání. Doručení e-mailu zatím nebylo potvrzeno.', 'Odeslání se nepodařilo potvrdit. Zkuste to znovu nebo nám napište na ', 'Probíhá bezpečnostní kontrola… Dotaz se odešle automaticky.'],
-  de: ['Anfrage senden', 'Wird gesendet…', 'Ihre Anfrage ist zum Versand vorgemerkt. Die Zustellung der E-Mail ist noch unbestätigt.', 'Die Übermittlung konnte nicht bestätigt werden. Bitte versuchen Sie es erneut oder schreiben Sie an ', 'Sicherheitsprüfung läuft… Ihre Anfrage wird automatisch gesendet.']
+  en: ['Send enquiry', 'Sending…', "Thank you for your message. We’ll reply shortly.", 'We couldn’t confirm submission. Please try again or email us at ', 'Checking security… Your enquiry will send automatically.'],
+  tr: ['Talebi gönder', 'Gönderiliyor…', "Mesajınız için teşekkür ederiz. Kısa süre içinde size yanıt vereceğiz.", 'Gönderim doğrulanamadı. Lütfen tekrar deneyin veya bize e-posta gönderin: ', 'Güvenlik kontrol ediliyor… Talebiniz otomatik gönderilecek.'],
+  cs: ['Odeslat dotaz', 'Odesílání…', "Děkujeme za vaši zprávu. Brzy vám odpovíme.", 'Odeslání se nepodařilo potvrdit. Zkuste to znovu nebo nám napište na ', 'Probíhá bezpečnostní kontrola… Dotaz se odešle automaticky.'],
+  de: ['Anfrage senden', 'Wird gesendet…', "Vielen Dank für Ihre Nachricht. Wir werden Ihnen in Kürze antworten.", 'Die Übermittlung konnte nicht bestätigt werden. Bitte versuchen Sie es erneut oder schreiben Sie an ', 'Sicherheitsprüfung läuft… Ihre Anfrage wird automatisch gesendet.']
 };
 
 export function configureDelivery(form) {
