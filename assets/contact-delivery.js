@@ -59,7 +59,7 @@ export function configureDelivery(form) {
     form.setAttribute('aria-busy', 'true');
     status.dataset.state = 'pending';
     status.textContent = token ? sending : verify;
-    const fields = [...form.querySelectorAll('input, select, textarea')];
+    const fields = [...form.querySelectorAll('.contact-fields input, .contact-fields select, .contact-fields textarea')];
     fields.forEach(field => { field.disabled = true; });
     try {
       const responseToken = await waitForToken();
