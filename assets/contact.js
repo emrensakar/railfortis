@@ -1,4 +1,4 @@
-import { configureDelivery } from "./contact-delivery.js";
+import { configureDelivery } from "./contact-delivery.js?v=20261210-2";
 import { readDecision, planText } from "./decision-check.js";
 import { choices, services } from "./check-options.js";
 import { readEvidence, products, orderedAreas, evidenceStates, actionText } from "./evidence.js";

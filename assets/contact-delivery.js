@@ -1,16 +1,28 @@
 const endpoint = '/api/contact';
 const sitekey = '0x4AAAAAAGpOUnWWpPKVlxbN';
 const copy = {
-  en: ['Send enquiry', 'Sending…', "Thank you for your message. We’ll reply shortly.", 'We couldn’t confirm submission. Please try again or email us at ', 'Checking security… Your enquiry will send automatically.'],
-  tr: ['Talebi gönder', 'Gönderiliyor…', "Mesajınız için teşekkür ederiz. Kısa süre içinde size yanıt vereceğiz.", 'Gönderim doğrulanamadı. Lütfen tekrar deneyin veya bize e-posta gönderin: ', 'Güvenlik kontrol ediliyor… Talebiniz otomatik gönderilecek.'],
-  cs: ['Odeslat dotaz', 'Odesílání…', "Děkujeme za vaši zprávu. Brzy vám odpovíme.", 'Odeslání se nepodařilo potvrdit. Zkuste to znovu nebo nám napište na ', 'Probíhá bezpečnostní kontrola… Dotaz se odešle automaticky.'],
-  de: ['Anfrage senden', 'Wird gesendet…', "Vielen Dank für Ihre Nachricht. Wir werden Ihnen in Kürze antworten.", 'Die Übermittlung konnte nicht bestätigt werden. Bitte versuchen Sie es erneut oder schreiben Sie an ', 'Sicherheitsprüfung läuft… Ihre Anfrage wird automatisch gesendet.']
+  en: ['Send enquiry', 'Sending…', 'Message sent successfully.', "Thank you for contacting RailFortis. We’ll reply shortly.", 'We couldn’t confirm submission. Please try again or email us at ', 'Checking security… Your enquiry will send automatically.'],
+  tr: ['Talebi gönder', 'Gönderiliyor…', 'Mesajınız başarıyla gönderildi.', 'RailFortis ile iletişime geçtiğiniz için teşekkür ederiz. Kısa süre içinde size yanıt vereceğiz.', 'Gönderim doğrulanamadı. Lütfen tekrar deneyin veya bize e-posta gönderin: ', 'Güvenlik kontrol ediliyor… Talebiniz otomatik gönderilecek.'],
+  cs: ['Odeslat dotaz', 'Odesílání…', 'Zpráva byla úspěšně odeslána.', 'Děkujeme, že jste kontaktovali RailFortis. Brzy vám odpovíme.', 'Odeslání se nepodařilo potvrdit. Zkuste to znovu nebo nám napište na ', 'Probíhá bezpečnostní kontrola… Dotaz se odešle automaticky.'],
+  de: ['Anfrage senden', 'Wird gesendet…', 'Nachricht erfolgreich gesendet.', 'Vielen Dank, dass Sie RailFortis kontaktiert haben. Wir antworten Ihnen in Kürze.', 'Die Übermittlung konnte nicht bestätigt werden. Bitte versuchen Sie es erneut oder schreiben Sie an ', 'Sicherheitsprüfung läuft… Ihre Anfrage wird automatisch gesendet.']
 };
 
 export function configureDelivery(form) {
   if (!['https://railfortis.eu', 'https://www.railfortis.eu'].includes(location.origin)) return null;
-  const [send, sending, accepted, failed, verify] = copy[document.documentElement.lang] || copy.en;
+  const [send, sending, successTitle, successText, failed, verify] = copy[document.documentElement.lang] || copy.en;
   const status = document.querySelector('#delivery-status');
+  const success = document.createElement('section');
+  success.className = 'contact-success';
+  success.hidden = true;
+  success.tabIndex = -1;
+  success.setAttribute('role', 'status');
+  success.setAttribute('aria-live', 'polite');
+  const heading = document.createElement('h3');
+  heading.textContent = successTitle;
+  const description = document.createElement('p');
+  description.textContent = successText;
+  success.append(heading, description);
+  form.after(success);
   const button = form.querySelector('[type="submit"]');
   button.textContent = send;
   document.querySelector('#delivery').hidden = true;
@@ -71,10 +83,10 @@ export function configureDelivery(form) {
       });
       const receipt = response.status === 202 ? await response.json() : null;
       if (receipt?.status === 'accepted' && receipt.requestId === key) {
-        status.textContent = accepted;
-        status.dataset.state = 'queued';
+        status.textContent = '';
         form.hidden = true;
-        status.focus();
+        success.hidden = false;
+        success.focus();
         return true;
       }
     } catch { /* Preserve the draft when the network or provider is unavailable. */ }

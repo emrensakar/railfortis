@@ -36,6 +36,11 @@
 }
 
 #delivery-status:not(:empty) { padding: 1rem; border-left: 4px solid var(--copper); }
-#delivery-status[data-state="queued"] { background: #e6eee8; color: #123b3d; font-weight: 600; }
 #delivery-status[data-state="error"] { background: #fff1e8; }
 .contact-page button:disabled { opacity: .7; cursor: wait; }
+.contact-page #enquiry-form[hidden],
+.contact-page .contact-success[hidden] { display: none !important; }
+.contact-success { padding: clamp(1.5rem, 3vw, 2.5rem); border-left: 4px solid var(--copper); background: #e6eee8; color: var(--petrol); }
+.contact-success h3 { margin: 0 0 .5rem; font: 600 clamp(1.5rem, 2.5vw, 2rem) var(--heading); }
+.contact-success p { margin: 0; }
+.contact-success:focus { outline: 2px solid var(--petrol); outline-offset: 3px; }
