@@ -31,7 +31,7 @@ if (decisionPlan) {
 }
 if (decisionPlan || review || hasSelfCheck) {
   const context = document.querySelector("#check-context");
-  context.textContent = decisionPlan ? "Váš plán je v níže uvedeném šetření. Upravte ho, než připravíte návrh." : "Vaše odpovědi na šek budou zahrnuty do editativního návrhu.";
+  context.textContent = decisionPlan ? "Zpráva níže obsahuje váš plán. Její text můžete upravit." : "K dotazu připojíme vaše odpovědi ze sebehodnocení.";
   context.hidden = false;
 }
 
@@ -73,8 +73,8 @@ form.addEventListener("submit", async event => {
 
   draft.value = lines.join("\n");
   status.textContent = "";
-  if (deliver && await deliver({ ...Object.fromEntries(new FormData(form)), locale: document.documentElement.lang, enquiry: draft.value })) {
-    panel.hidden = true;
+  if (deliver) {
+    await deliver({ ...Object.fromEntries(new FormData(form)), locale: document.documentElement.lang, enquiry: draft.value });
     return;
   }
   panel.hidden = false;

@@ -34,3 +34,8 @@
   .contact-lead .intro { margin: .65rem 0 1rem; max-width: 50ch; }
   .direct-contact { padding-top: .7rem; }
 }
+
+#delivery-status:not(:empty) { padding: 1rem; border-left: 4px solid var(--copper); }
+#delivery-status[data-state="queued"] { background: #e6eee8; color: #123b3d; font-weight: 600; }
+#delivery-status[data-state="error"] { background: #fff1e8; }
+.contact-page button:disabled { opacity: .7; cursor: wait; }

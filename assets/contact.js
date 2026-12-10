@@ -31,7 +31,7 @@ if (decisionPlan) {
 }
 if (decisionPlan || review || hasSelfCheck) {
   const context = document.querySelector("#check-context");
-  context.textContent = decisionPlan ? "Your plan is in the enquiry below. Edit it before preparing your draft." : "Your self-check answers will be included in the editable draft.";
+  context.textContent = decisionPlan ? "Your plan is included below. You can edit the message." : "Your self-check answers will be included with your enquiry.";
   context.hidden = false;
 }
 
@@ -73,8 +73,8 @@ form.addEventListener("submit", async event => {
 
   draft.value = lines.join("\n");
   status.textContent = "";
-  if (deliver && await deliver({ ...Object.fromEntries(new FormData(form)), locale: document.documentElement.lang, enquiry: draft.value })) {
-    panel.hidden = true;
+  if (deliver) {
+    await deliver({ ...Object.fromEntries(new FormData(form)), locale: document.documentElement.lang, enquiry: draft.value });
     return;
   }
   panel.hidden = false;
